@@ -10,7 +10,7 @@
  * 官網和岔頁切換頁面時，GA4 的「加強型評估」會自動記錄成一次瀏覽，不用另外寫。
  */
 (function () {
-  var ID = 'G-XXXXXXXXXX';
+  var ID = 'G-Q9RXHPGRQ5';
 
   if (!/^G-[A-Z0-9]{4,}$/.test(ID) || ID === 'G-XXXXXXXXXX') return;
   if (location.hostname !== 'margin-protocol.github.io') return; // 本機預覽不記錄
