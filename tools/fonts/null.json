@@ -68,13 +68,22 @@
    "as_is": [
     "latin"
    ],
-   "preload": false
+   "preload": true
+  },
+  {
+   "name": "Saira Condensed",
+   "weights": [
+    400
+   ],
+   "as_is": [
+    "latin"
+   ],
+   "preload": true
   },
   {
    "name": "Saira Condensed",
    "weights": [
     300,
-    400,
     500,
     600
    ],
