@@ -22,15 +22,16 @@
       if (list.some(function (m) { return m.type === 'characterData' ? missing(m.target.data) : Array.from(m.addedNodes).some(function (n) { return missing(n.textContent); }); })) fill();
     });
     function fill() {
-      watcher.disconnect(); removeEventListener('input', typed);
+      watcher.disconnect(); removeEventListener('input', typed); document.fonts.removeEventListener('loadingerror', fill);
       var link = document.createElement('link'); link.rel = 'stylesheet'; link.href = 'https://fonts.googleapis.com/css2?family=' + fonts + '&display=swap';
       document.head.prepend(link); // 放最前面：兩邊都有的字，用站上自己的檔案
     }
     var words = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT), text = '';
     while (words.nextNode()) if (!/^(SCRIPT|STYLE|NOSCRIPT|TEMPLATE)$/.test(words.currentNode.parentNode.nodeName)) text += words.currentNode.data;
-    if (missing(text)) return fill();
+    if (missing(text) || Array.from(document.fonts).some(function (f) { return f.status === 'error'; })) return fill();
     watcher.observe(document.body, { subtree: true, childList: true, characterData: true });
     addEventListener('input', typed);
+    document.fonts.addEventListener('loadingerror', fill); // 剛好換版、舊的字型檔已經不在了：也去 Google 補
   }
   function start() { if (window.requestIdleCallback) requestIdleCallback(watch, { timeout: 3000 }); else setTimeout(watch, 500); }
   if (document.readyState === 'complete') start(); else addEventListener('load', start);
