@@ -39,26 +39,32 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600&display=swap">
 <style>
-:root{--black:#19191F;--ivory:#EAE4DA;--lilac:#A99AB8}
+:root{color-scheme:dark;--black:#19191F;--ivory:#EAE4DA;--lilac:#A99AB8}
 *{box-sizing:border-box;margin:0;padding:0}
-html,body{height:100%}
-body{background:var(--black);color:var(--ivory);font-family:"Noto Serif TC",serif;display:flex;align-items:center;justify-content:center;padding:48px 16px;line-height:1.7}
+body{background:var(--black);color:var(--ivory);font-family:"Noto Serif TC",serif;display:flex;align-items:center;justify-content:center;min-height:100vh;min-height:100svh;padding:max(48px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(48px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));line-height:1.7}
 main{max-width:520px;width:100%;text-align:center}
-.door{width:44px;height:60px;margin:0 auto 28px;border:2px solid var(--ivory);border-bottom:none;border-radius:22px 22px 0 0;position:relative}
-.door::after{content:"";position:absolute;right:9px;top:32px;width:5px;height:5px;border-radius:50%;background:var(--lilac)}
+.mark{display:block;width:auto;height:72px;margin:0 auto 28px}
 h1{font-weight:600;font-size:clamp(26px,7vw,36px);letter-spacing:.12em}
 h1 small{display:block;font-size:.5em;font-weight:400;letter-spacing:.4em;color:var(--lilac);margin-top:6px}
 .tag{margin:24px 0 36px;font-size:15px;opacity:.85}
-.go{display:inline-block;padding:12px 28px;border:1px solid var(--lilac);color:var(--ivory);text-decoration:none;letter-spacing:.15em;border-radius:2px;transition:background .2s}
+.go{display:inline-block;padding:12px 28px;border:1px solid var(--lilac);color:var(--ivory);text-decoration:none;letter-spacing:.15em;border-radius:2px;transition:background .2s,color .2s}
 .go:hover,.go:focus-visible{background:var(--lilac);color:var(--black)}
-nav{margin-top:40px;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;font-size:14px}
-nav a{color:var(--lilac);text-decoration:none;border-bottom:1px solid transparent}
-nav a:hover{border-color:var(--lilac)}
+.go:active{background:var(--ivory);border-color:var(--ivory);color:var(--black)}
+a:focus-visible{outline:2px solid var(--lilac);outline-offset:3px;border-radius:2px}
+nav{margin-top:32px;display:flex;flex-wrap:wrap;justify-content:center;gap:0 20px;font-size:15px}
+nav a{display:inline-flex;align-items:center;min-height:44px;color:var(--lilac);text-decoration:underline transparent 1px;text-underline-offset:.4em;transition:color .2s,text-decoration-color .2s}
+nav a:hover,nav a:active{color:var(--ivory);text-decoration-color:var(--lilac)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
 <main>
-  <div class="door" aria-hidden="true"></div>
+  <svg class="mark" viewBox="85 45 387 735" aria-hidden="true" focusable="false">
+    <defs><linearGradient id="mark-side" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A99AB8" stop-opacity=".55"/><stop offset="1" stop-color="#A99AB8" stop-opacity=".95"/></linearGradient></defs>
+    <polygon points="335,276 472,200 472,780 335,730" fill="url(#mark-side)"/>
+    <polygon points="262,320 335,282 335,730 262,705" fill="#A99AB8" fill-opacity=".35"/>
+    <polygon points="85,175 335,45 335,282 262,320 262,705 85,770" fill="#EAE4DA"/>
+  </svg>
   <h1>MARGIN PROTOCOL.<small>頁邊協定</small></h1>
   <p class="tag">Where stories meet systems.<br>在文字與系統之間，創造另一種可能。</p>
   <a class="go" href="/studio/">進入工作室</a>
