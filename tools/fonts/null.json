@@ -1,0 +1,98 @@
+{
+ "repo": "../null",
+ "out": "fonts",
+ "css": "fonts/more.css",
+ "inline": true,
+ "pages": [
+  "index.html"
+ ],
+ "families": [
+  {
+   "name": "Noto Serif TC",
+   "weights": [
+    400,
+    500,
+    600,
+    700,
+    900
+   ],
+   "static": true,
+   "groups": [
+    {
+     "weights": [
+      400
+     ],
+     "chars": " !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~ ·×©—–‘’“”…評｜估次紀級錄開・一下不中人件備入內公分別前受名型大姓完定室已度忘成文料明格模權法無現第節系統者與號訊說資過部重限險頁類風點↗≠　、。上世並主之九也事五什介代以任份但位低何作來例供依信修個們傷僅全兩共具出判利制刷副劇務協即參反可各合同否員問啟單因在外多央如始學它安官害家密察實將專對尚層屬岔工左差市師平年床序府庫建張很後得復心怕性悲想意應所才持授接提據擴支放政效救教數新於日旨早是時更有服期未本析果查校核案梯棟業極構機檔正歷每民決治派流源準為物特犯獄玩珀理琥生產用由男界畫異痣療發的監相看真眼眾睛短研示程稱穩究立章等策管結經維線編罪置考職能臨自至色行表裡複要規覺觀解計設認議護讀起足跨身載辦這連進遊運違適選邊醫銀錶鐘間閱關階際集難需面題願顯首高髮麼齡，／：",
+     "preload": true
+    },
+    {
+     "weights": [
+      500
+     ],
+     "chars": " !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~ ·×©—–‘’“”…分級類↗。一下之乎也事人代估似作來個做判制力只合否好它定實尚工己度式成效方明是有未核每決測為無犯理由的目看確碼等罪能自複評說起都限險預風，？"
+    },
+    {
+     "weights": [
+      600
+     ],
+     "chars": "始玩遊開"
+    },
+    {
+     "weights": [
+      700
+     ],
+     "chars": " !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~ ·×©—–‘’“”…一世人什估你們分別制受只察度庫心所接料明有核格次法測為無物特界畫當章第節者能被觀計評說資都險預類風麼，？｜"
+    },
+    {
+     "weights": [
+      900
+     ],
+     "chars": " !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~ ·×©—–‘’“”…。下不久事件低你來到力回因大套如始它已底很意我暴會有果止沒注活測為犯直知答系統經罪而這過道重開阻降預，？"
+    },
+    {
+     "about": "網站上其他的字：真的用到才會下載",
+     "files": [
+      "index.html"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Saira",
+   "weights": [
+    100,
+    200,
+    300,
+    400
+   ],
+   "as_is": [
+    "latin"
+   ],
+   "preload": false
+  },
+  {
+   "name": "Saira Condensed",
+   "weights": [
+    300,
+    400,
+    500,
+    600
+   ],
+   "as_is": [
+    "latin"
+   ],
+   "preload": false
+  },
+  {
+   "name": "IBM Plex Mono",
+   "weights": [
+    400,
+    500
+   ],
+   "as_is": [
+    "latin"
+   ],
+   "preload": false
+  }
+ ]
+}

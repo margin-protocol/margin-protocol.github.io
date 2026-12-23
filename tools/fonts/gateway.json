@@ -1,0 +1,41 @@
+{
+ "repo": ".",
+ "out": "fonts",
+ "css": "fonts/more.css",
+ "inline": true,
+ "pages": [
+  "index.html"
+ ],
+ "families": [
+  {
+   "name": "Noto Serif TC",
+   "weights": [
+    400,
+    600
+   ],
+   "static": true,
+   "groups": [
+    {
+     "weights": [
+      400
+     ],
+     "chars": " !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~ ·×©—–‘’“”…。《》一七之作入具創協另可在婚字完定室小居岔工式愛成手文未機民理的種第管籍系統能與處造進邊間頁，",
+     "preload": true
+    },
+    {
+     "weights": [
+      600
+     ],
+     "chars": ".ACGILMNOPRT",
+     "preload": true
+    },
+    {
+     "about": "網站上其他的字：真的用到才會下載",
+     "files": [
+      "index.html"
+     ]
+    }
+   ]
+  }
+ ]
+}
