@@ -224,7 +224,7 @@ def main():
         allowed = set().union(*[parse_range(r) for _, _, _, r in faces]) & cover(name)
         for wset in (weights if fam.get('static') else [weights]):
             ws, seen, n = wset if isinstance(wset, list) else [wset], set(), 0
-            for g in fam.get('groups', []):
+            for k, g in enumerate(fam.get('groups', [])):
                 if g.get('weights') and not set(ws) & set(g['weights']):
                     continue
                 count = collections.Counter()
@@ -234,7 +234,8 @@ def main():
                 top = int(g.get('below', '110000'), 16)
                 want += sorted(map(chr, {c for sub, _, _, r in faces if sub in g.get('google', []) for c in parse_range(r) if c < top}))
                 if g.get('files'):
-                    want += [chr(c) for _, part in sorted(before.get((name, ws[0]), {}).items()) for c in sorted(part) if c >= 0x2e80 or chr(c) in count]
+                    rest = set(''.join(h.get('chars', '') for h in fam['groups'][k + 1:]))  # 後面的組自己會收的字，不要搶過來
+                    want += [chr(c) for _, part in sorted(before.get((name, ws[0]), {}).items()) for c in sorted(part) if chr(c) in count or (c >= 0x2e80 and chr(c) not in rest)]
                 want += [c for c, _ in sorted(count.items(), key=lambda x: (-x[1], x[0]))]
                 if set(want) & set(MARKS) - seen:
                     want = list(MARKS) + want
@@ -264,7 +265,8 @@ def main():
         base = conf.get('url') or os.path.relpath(out_dir, os.path.dirname(page)).replace(os.sep, '/')  # url：要打包的網站，網址不是照檔案位置算的
         if os.path.basename(page) == '404.html':  # 不管哪個網址找不到都會出這一頁，只能用完整路徑
             base = conf['site'] + conf['out']
-        tags = ''.join(f'<link rel="preload" href="{base}/{fn}" as="font" type="font/woff2" crossorigin>\n' for fn, only in preload.items() if only is True or page in files_of(only))
+        soon = ' fetchpriority="low"' if conf.get('js_first') else ''  # 畫面要等程式跑完才有的網站（React）：程式先下載，字型排在後面
+        tags = ''.join(f'<link rel="preload" href="{base}/{fn}" as="font" type="font/woff2" crossorigin{soon}>\n' for fn, only in preload.items() if only is True or page in files_of(only))
         tags += f'<style>/* {note} */\n' + '\n'.join(first).replace('url(@/', f'url({base}/') + '\n</style>\n' if first else ''
         t = re.sub(r'(<!-- FONTS -->\n).*?(<!-- /FONTS -->)', lambda m: m[1] + tags + m[2], s, flags=re.S)
         if '<!-- /FONTS -->' not in s:
