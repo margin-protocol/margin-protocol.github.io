@@ -4,6 +4,7 @@
   pip install fonttools brotli
   python3 tools/build-fonts.py null            重做那個網站的字型檔、@font-face 和各頁的 preload
   python3 tools/build-fonts.py null --check    只檢查有沒有字沒收進來（有的話列出來，結束碼 1）
+  python3 tools/build-fonts.py null --regroup  重新照出現次數分檔（平常不用：新的字會接在最後面，其他檔案不動）
 
 各站的設定在 tools/fonts/<網站>.json，網站的 repo 要跟這個 repo 放在同一個資料夾底下。
 岔頁和頁間居民常常加字，工具在它們自己的 repo 裡（scripts/build_fonts.py、tools/build-fonts.py），用法一樣。
@@ -180,6 +181,12 @@ def main():
             print('網站上的字都收在字型檔裡了')
         sys.exit(0 if ok else 1)
     os.makedirs(out_dir, exist_ok=True)
+    # 上次怎麼分的照舊，新的字接在最後面：只有最後一個檔會變，回訪的人不用重抓其他的。--regroup 才照出現次數重新分
+    before = {}
+    if '--regroup' not in sys.argv:
+        css = ''.join(open(p, encoding='utf8').read() for p in [css_path] + files_of(conf.get('pages', []))[:1] if os.path.exists(p))
+        for fam, w, n, rng in re.findall(r'font-family:"([^"]+)"[^}]*?font-weight:(\d+)[^}]*?/[a-z-]+\.[0-9-]*?-(\d+)\.[0-9a-f]{8}\.woff2\)[^}]*?unicode-range:([^;}]+)', css):
+            before.setdefault((fam, int(w)), {})[int(n)] = parse_range(rng)
     old = {p for p in os.listdir(out_dir) if re.fullmatch(r'[a-z-]+\.[0-9a-z-]+\.[0-9a-f]{8}\.woff2', p)}
     rules, first, preload, kept, report = [], [], {}, set(), []
 
@@ -221,6 +228,8 @@ def main():
                 want = list(dict.fromkeys(g.get('chars', '')))  # 指名的照寫的順序，其他的常用字排前面（同一段的字比較可能一起用到）
                 top = int(g.get('below', '110000'), 16)
                 want += sorted(map(chr, {c for sub, _, _, r in faces if sub in g.get('google', []) for c in parse_range(r) if c < top}))
+                if g.get('files'):
+                    want += [chr(c) for _, part in sorted(before.get((name, ws[0]), {}).items()) for c in sorted(part) if c >= 0x2e80 or chr(c) in count]
                 want += [c for c, _ in sorted(count.items(), key=lambda x: (-x[1], x[0]))]
                 chars = [c for c in dict.fromkeys(want) if ord(c) in allowed and c not in seen]
                 seen |= set(chars)
