@@ -163,6 +163,19 @@ def cover(family):
     return set(TTFont(source(family, 400)[0], lazy=True).getBestCmap())
 
 
+def fill(path, begin, end, text):
+    """把檔案裡兩個標記中間的內容換掉。換行照檔案原本的寫法（在 Windows 存的檔是 CRLF）。"""
+    with open(path, encoding='utf8', newline='') as f:
+        s = f.read()
+    if end not in s:
+        return print(f'注意：{os.path.relpath(path, ROOT)} 沒有 {begin} 標記，沒有寫進去')
+    text = text.replace('\n', '\r\n') if '\r\n' in s else text
+    t = re.sub(f'({re.escape(begin)}\r?\n).*?({re.escape(end)})', lambda m: m[1] + text + m[2], s, flags=re.S)
+    if t != s:
+        with open(path, 'w', encoding='utf8', newline='') as f:
+            f.write(t)
+
+
 def main():
     conf = json.load(open(CONF, encoding='utf8'))
     out_dir, css_path = os.path.join(ROOT, conf['out']), os.path.join(ROOT, conf['css'])
@@ -207,7 +220,7 @@ def main():
         return fn
 
     def rule(family, weight, fn, rng, early, style='normal'):
-        (first if early or conf.get('inline') else rules).append(f'@font-face{{font-family:"{family}";font-style:{style};font-weight:{weight};font-display:swap;src:url(@/{fn}) format("woff2");unicode-range:{rng}}}')
+        (first if (early and not conf.get('into')) or conf.get('inline') else rules).append(f'@font-face{{font-family:"{family}";font-style:{style};font-weight:{weight};font-display:swap;src:url(@/{fn}) format("woff2");unicode-range:{rng}}}')
         if early:
             preload[fn] = early  # True＝每一頁都先抓；也可以是檔名規則的清單，只有那幾頁先抓
 
@@ -247,7 +260,7 @@ def main():
                     weight = ws[0] if len(ws) == 1 else (min(ws), max(ws))
                     fn = save(f"{slug}.{'-'.join(map(str, [ws[0]] if len(ws) == 1 else [min(ws), max(ws)]))}-{n}", subset(name, weight, part, fam.get('line')))
                     for w in ws:
-                        rule(name, w, fn, as_range(part), g.get('preload') and i == 0)
+                        rule(name, w, fn, as_range(part), i == 0 and g.get('preload'))
     with open(os.path.join(out_dir, 'OFL.txt'), 'w', encoding='utf8') as f:
         f.write('\n\n'.join(f"{name}\n{'=' * len(name)}\n" + open(download(f"https://raw.githubusercontent.com/google/fonts/main/ofl/{name.lower().replace(' ', '')}/OFL.txt"), encoding='utf8').read().strip() for name in dict.fromkeys(fam['name'] for fam in conf['families'])) + '\n')
     for p in old - kept:
@@ -255,24 +268,22 @@ def main():
     # 一進來就用得到的（設定裡 preload 的）：@font-face 直接寫在頁面裡，檔案先抓；其他的放在樣式表，畫到那些字才會下載。
     # 只有一頁的小網站設 inline，規則全部寫在頁面裡，不用多一個檔案
     note = 'margin-protocol.github.io 的 tools/build-fonts.py 產生的，不要手改'
-    if rules:
+    text = f'/* {note} */\n' + '\n'.join(rules).replace('url(@/', f'url({rel}/') + '\n'
+    if conf.get('into'):  # 寫進網站原本就有的樣式表（/* FONTS */ 和 /* /FONTS */ 中間），不另外開檔
+        fill(css_path, '/* FONTS */', '/* /FONTS */', text)
+    elif rules:
         with open(css_path, 'w', encoding='utf8') as f:
-            f.write(f'/* {note} */\n' + '\n'.join(rules).replace('url(@/', f'url({rel}/') + '\n')
+            f.write(text)
     elif os.path.exists(css_path):
         os.remove(css_path)
     for page in files_of(conf.get('pages', [])):
-        s = open(page, encoding='utf8').read()
         base = conf.get('url') or os.path.relpath(out_dir, os.path.dirname(page)).replace(os.sep, '/')  # url：要打包的網站，網址不是照檔案位置算的
         if os.path.basename(page) == '404.html':  # 不管哪個網址找不到都會出這一頁，只能用完整路徑
             base = conf['site'] + conf['out']
         soon = ' fetchpriority="low"' if conf.get('js_first') else ''  # 畫面要等程式跑完才有的網站（React）：程式先下載，字型排在後面
         tags = ''.join(f'<link rel="preload" href="{base}/{fn}" as="font" type="font/woff2" crossorigin{soon}>\n' for fn, only in preload.items() if only is True or page in files_of(only))
         tags += f'<style>/* {note} */\n' + '\n'.join(first).replace('url(@/', f'url({base}/') + '\n</style>\n' if first else ''
-        t = re.sub(r'(<!-- FONTS -->\n).*?(<!-- /FONTS -->)', lambda m: m[1] + tags + m[2], s, flags=re.S)
-        if '<!-- /FONTS -->' not in s:
-            print(f'注意：{os.path.relpath(page, ROOT)} 沒有 <!-- FONTS --> 標記，沒有寫進去')
-        elif t != s:
-            open(page, 'w', encoding='utf8').write(t)
+        fill(page, '<!-- FONTS -->', '<!-- /FONTS -->', tags)
     for fn, size in report:
         print(f'{size / 1024:7.1f} KB  {fn}')
     print(f'{sum(s for _, s in report) / 1024:7.1f} KB  一共 {len(report)} 個檔')
