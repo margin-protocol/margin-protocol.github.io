@@ -1,0 +1,83 @@
+{
+ "repo": "../lexnote",
+ "url": "https://margin-protocol.github.io/lexnote/fonts",
+ "out": "fonts",
+ "css": "fonts/more.css",
+ "inline": true,
+ "pages": [
+  "index.html"
+ ],
+ "families": [
+  {
+   "name": "Noto Sans TC",
+   "weights": [
+    400,
+    500,
+    700
+   ],
+   "static": true,
+   "groups": [
+    {
+     "weights": [
+      400
+     ],
+     "chars": " !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~ ·×©—–‘’“”…　、。・一上不主之二交人今他以件任份何你例保修個備催傳債先免其具出分刑判別刪到則前匯反只可台名哪器嚇在地基增天女妨始存定客害尋工己序庫強待律得從性恐想意憲成或房手接換搜搬據改文料新方是暴書會本條構機權段決法清瀏為物用男的益目直眠示科程章第筆節範總罪置義習考脅腦自行術裝裡複要見覽觀記證護費資迫這違釋開限除電頻題願體高點（）＋，／：？",
+     "preload": true
+    },
+    {
+     "weights": [
+      500
+     ],
+     "chars": "12§"
+    },
+    {
+     "about": "網站上其他的字：真的用到才會下載",
+     "files": [
+      "index.html"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Noto Serif TC",
+   "weights": [
+    500,
+    700,
+    900
+   ],
+   "static": true,
+   "groups": [
+    {
+     "weights": [
+      700
+     ],
+     "chars": "事交件刑制強性憲成收文條構民法目科罪藏要訟訴｜",
+     "preload": true
+    },
+    {
+     "weights": [
+      900
+     ],
+     "chars": "刑律憲我房書民法的"
+    },
+    {
+     "about": "網站上其他的字：真的用到才會下載",
+     "files": [
+      "index.html"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Cormorant Garamond",
+   "weights": [
+    600,
+    700
+   ],
+   "as_is": [
+    "latin"
+   ],
+   "preload": false
+  }
+ ]
+}
