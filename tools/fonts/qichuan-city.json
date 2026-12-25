@@ -1,11 +1,11 @@
 {
- "repo": "../qichuan-city",
- "out": "site/fonts",
- "css": "site/style.css",
+ "repo": ".",
+ "out": "qichuan-city/fonts",
+ "css": "qichuan-city/style.css",
  "into": true,
  "pages": [
-  "site/*.html",
-  "site/characters/*.html"
+  "qichuan-city/*.html",
+  "qichuan-city/characters/*.html"
  ],
  "families": [
   {
@@ -33,9 +33,9 @@
      ],
      "chars": "下不也今以任但住來具出動化協及名咖啡固太宅完實專對工己店度很得必把提據於更林檔正求獨用發簡約經續能色裡解認調這部需；●・中乾交他位個光入刑區取只向員單回地場好安容小居已帶影心意感慣或改整料明晏果查歲比水沒洄清物當相看真程紀線繼習老聞落藏言話識讓資起通進重錄隨頁餐高麼黑點並二云互似你供們候做備內全兩其到制前加務參反受吃品商喜因圈坪型域執天子存客室少就床廚建彼律後徐從愛態我房持採接攝文新易最朝未本杜格桌楚模機檢櫃權歡止此毯汀沙消淨游潤然照熟班留知確私稱穩突立第結者職臥被見角訊說談護變負責走身辯近過遲那限隻集難電題食飯養館體髮",
      "preload": [
-      "site/city.html",
-      "site/places.html",
-      "site/play.html"
+      "qichuan-city/city.html",
+      "qichuan-city/places.html",
+      "qichuan-city/play.html"
      ]
     },
     {
@@ -95,7 +95,7 @@
      ],
      "chars": " !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~ ·×©—–‘’“”…中事住公刑區半南司商問圈園場境大學宅安室察局岸店廣後心房春晝書柳榕水河法澄濱環甜町白眠硯禾警醒醫野隊雨青顧麵｜",
      "preload": [
-      "site/places.html"
+      "qichuan-city/places.html"
      ]
     },
     {
@@ -105,8 +105,8 @@
      ],
      "chars": "棲川市徐汀云游未遲林晏洄簡牧陽",
      "preload": [
-      "site/index.html",
-      "site/characters/*.html"
+      "qichuan-city/index.html",
+      "qichuan-city/characters/*.html"
      ]
     },
     {
@@ -116,7 +116,7 @@
      ],
      "chars": " !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~ ·×©—–‘’“”…",
      "preload": [
-      "site/city.html"
+      "qichuan-city/city.html"
      ]
     },
     {
@@ -126,14 +126,14 @@
      ],
      "chars": " !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~ ·×©—–‘’“”…。「」一不事人他你來個允兇先其別反問喜多好少就己很從想我手拆據是會歡死活煩牆犯猜的目相真知空罪能自行要許說談謊證跟道都鎖門間陪需題麻，",
      "preload": [
-      "site/characters/*.html"
+      "qichuan-city/characters/*.html"
      ]
     },
     {
      "about": "網站上其他的字：真的用到才會下載",
      "files": [
-      "site/*.html",
-      "site/characters/*.html"
+      "qichuan-city/*.html",
+      "qichuan-city/characters/*.html"
      ],
      "size": 230
     }

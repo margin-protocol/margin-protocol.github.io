@@ -1,0 +1,4751 @@
+/* FONTS */
+/* margin-protocol.github.io 的 tools/build-fonts.py 產生的，不要手改 */
+@font-face{font-family:"Noto Serif TC";font-style:normal;font-weight:300;font-display:swap;src:url(fonts/noto-serif-tc.300-1.a7a27ab1.woff2) format("woff2");unicode-range:U+20-7e,U+a9,U+b7,U+d7,U+2013-2014,U+2018-2019,U+201c-201d,U+2026,U+3001-3002,U+3008-3011,U+30fb,U+4e00,U+4e0d,U+4e8b,U+4eba,U+4ed6,U+4f60,U+4f86,U+500b,U+5141,U+5147-5148,U+5176,U+5225,U+53cd,U+554f,U+559c,U+591a,U+597d,U+5c11,U+5c31,U+5df1,U+5f88,U+5f9e,U+60f3,U+6211,U+624b,U+62c6,U+64da,U+662f,U+6703,U+6b61,U+6b7b,U+6d3b,U+7169,U+7246,U+72af,U+731c,U+7684,U+76ee,U+76f8,U+771f,U+77e5,U+7a7a,U+7f6a,U+80fd,U+81ea,U+884c,U+8981,U+8a31,U+8aaa,U+8ac7,U+8b0a,U+8b49,U+8ddf,U+9053,U+90fd,U+9396,U+9580,U+9593,U+966a,U+9700,U+984c,U+9ebb,U+ff01,U+ff08-ff09,U+ff0c,U+ff0e,U+ff1a-ff1b,U+ff1f}
+@font-face{font-family:"Noto Serif TC";font-style:normal;font-weight:300;font-display:swap;src:url(fonts/noto-serif-tc.300-2.e1cd9800.woff2) format("woff2");unicode-range:U+2192,U+2197,U+25cf,U+2605,U+4e0a-4e0b,U+4e26,U+4e2d,U+4e3b,U+4e4b,U+4e5f,U+4e86,U+4e91,U+4ea4,U+4eca,U+4ecd,U+4ee3,U+4ee5,U+4ef6,U+4efb,U+4f46,U+4f4d,U+4f4f,U+4f5c,U+4f7f,U+4f9b,U+4f9d,U+4fc2,U+4fdd,U+5149,U+5165,U+516c,U+5171,U+5177,U+51fa,U+5206,U+5211,U+5230,U+526f,U+52d5,U+5340,U+534a,U+5354,U+539f,U+53ca-53cb,U+53ea,U+53ef,U+5408,U+540c-540d,U+5411,U+5496,U+54c1,U+54e1,U+5546,U+5561,U+55ae,U+56fa,U+5716,U+5728,U+5730,U+578b,U+57ce,U+5834,U+5883,U+5916,U+5927,U+592a,U+5b50,U+5b78,U+5b85,U+5b89,U+5b8c,U+5b9a,U+5ba2,U+5ba4,U+5bb6,U+5bc6,U+5be6,U+5c08,U+5c0d,U+5c0f,U+5ddd,U+5de5,U+5e02,U+5e2b,U+5e36,U+5e38,U+5e73,U+5e8a,U+5e97,U+5ea6,U+5eda,U+5efa,U+5f0f,U+5f8c,U+5f90,U+5f97,U+5fc5,U+6027,U+60c5,U+610f,U+611b,U+611f,U+6163,U+6200,U+6210,U+6216,U+623f,U+628a,U+6301,U+6388,U+63a5,U+63d0,U+6539,U+653e,U+6559,U+6574,U+6599,U+65b0,U+65b9,U+65bc,U+65e5,U+660e,U+6642,U+664f,U+66f4,U+66f8,U+6709,U+672a,U+672c,U+6750,U+676f,U+6790,U+6797,U+679c,U+67e5,U+6848,U+684c,U+689d,U+68f2,U+696d,U+6a94,U+6ac3,U+6b63,U+6b72,U+6bd4,U+6c34,U+6c40,U+6c42,U+6c92,U+6c99,U+6cd5,U+6d04,U+6df1,U+6e05,U+6e38,U+6f64,U+70ba,U+71b1,U+7267,U+7269,U+7368,U+73ed,U+73fe,U+7406,U+74b0,U+751c,U+751f,U+7528,U+7531,U+7559,U+767c,U+76f4,U+770b,U+78ba,U+79c1,U+7a0b,U+7acb,U+7c21,U+7d00,U+7d93,U+7dda,U+7e8c,U+7fd2,U+800c,U+8207,U+8272,U+843d,U+8457,U+8463,U+85cf,U+8868,U+88e1,U+8996,U+89aa,U+89e3,U+8a08,U+8a2d,U+8a71,U+8a8d,U+8abf,U+8b66,U+8ca0,U+8cac,U+8cc7,U+8d77,U+8fd1,U+9019-901a,U+9032,U+9072,U+9152,U+91ab,U+91cd,U+9304,U+9577,U+958b,U+95dc,U+963f,U+967d,U+969b,U+9762,U+9867,U+98df,U+9ad8,U+9ed1,U+9ede,U+ff5c}
+@font-face{font-family:"Noto Serif TC";font-style:normal;font-weight:300;font-display:swap;src:url(fonts/noto-serif-tc.300-3.58b36237.woff2) format("woff2");unicode-range:U+c9,U+4e08-4e09,U+4e7e,U+4e8c,U+4e92,U+4e94,U+4ea1,U+4eab,U+4eae,U+4ec0,U+4efd,U+4f30,U+4f34,U+4f3c,U+4f4e,U+4f55,U+4fb6,U+4fd0,U+4fe1,U+4fee,U+5011,U+5019,U+504f,U+505a,U+505c,U+5076,U+5099,U+50b3,U+50cf,U+5145,U+5167-5169,U+518d,U+51b7,U+5224,U+5236,U+5247,U+524d,U+5256,U+52a0,U+52a9,U+52d9,U+5316,U+5319,U+5341,U+5373,U+53bb,U+53c3,U+53d6-53d7,U+53f8,U+5403,U+54ea,U+555f,U+5584,U+5634,U+56de,U+56e0,U+5708,U+5712,U+576a,U+57df,U+57f7,U+57fa,U+591c,U+5929,U+59d1,U+5b58,U+5b88,U+5b98,U+5bb9,U+5bbf,U+5bdf,U+5c40,U+5c45,U+5c55,U+5df2,U+5e03,U+5e74,U+5ea7,U+5ef3,U+5f71,U+5f7c,U+5f8b,U+5fc3,U+5fd8,U+6089,U+614b,U+6253,U+6280,U+63a1,U+63a8,U+651d,U+6536,U+653f,U+6545,U+6563,U+6587,U+65b7,U+65bd,U+6613,U+665a,U+6700,U+670b,U+671d,U+675c,U+6771,U+67b6,U+67d4,U+683c,U+6905,U+695a,U+69cb,U+6a01,U+6a21,U+6a23,U+6a5f,U+6aa2,U+6b0a,U+6b62,U+6b64,U+6bcf,U+6bef,U+6c23,U+6cb3,U+6d88,U+6de8,U+6e9d,U+6f2b,U+7070,U+70c8,U+7136,U+7167,U+719f,U+71c8,U+71df,U+723e,U+72c0,U+73a9,U+751a,U+754c,U+7576,U+7761,U+7814,U+7a31,U+7a69,U+7a76,U+7a81,U+7b2c,U+7ba1,U+7bc9,U+7c73,U+7cfb,U+7d04,U+7d22,U+7d30,U+7d50,U+7dad,U+7e3d,U+7e7c,U+7f6e,U+8001,U+8005,U+805e,U+8077,U+81e5,U+81f3,U+820a,U+8490,U+8655,U+8853,U+885d,U+8863,U+88ab,U+897f,U+898b,U+89d2,U+8a00,U+8a0a,U+8a18,U+8a55,U+8ad6,U+8b58,U+8b77,U+8b8a,U+8b93,U+8c61,U+8c93,U+8cea,U+8d70,U+8de8,U+8e0f,U+8eab,U+8eca,U+8fa8,U+8faf,U+904e,U+9054,U+9080,U+90a3,U+90e8,U+9451,U+9470,U+9650,U+9662,U+96a8,U+96bb,U+96c6,U+96dc,U+96e3,U+96fb,U+9752,U+975c,U+9760,U+9801,U+9818,U+98a8,U+98ef,U+990a,U+9910,U+9928,U+9a57,U+9ad4,U+9aee,U+9ebc,U+9ed8,U+ff0b,U+ff0f}
+@font-face{font-family:"Noto Serif TC";font-style:normal;font-weight:300;font-display:swap;src:url(fonts/noto-serif-tc.300-4.fb60e553.woff2) format("woff2");unicode-range:U+2194,U+4e01,U+4e14,U+4e45,U+4e82,U+4e88,U+4e9b,U+4f0f,U+4f11,U+4f38,U+4f54,U+4fb7,U+4fbf,U+5047,U+5065,U+5074-5075,U+50be,U+50c5,U+50f9,U+512a,U+5144,U+516b,U+516d,U+517c,U+51b0,U+51cc,U+51e0,U+5207,U+5229,U+5237,U+523a-523b,U+5269,U+5283,U+529b,U+52e4,U+5305,U+5348,U+5357,U+5360,U+5370,U+537b,U+537f,U+53c9,U+53e3-53e4,U+53e6,U+53eb,U+53f3,U+5404,U+5410,U+542b,U+5433,U+5438,U+5468,U+5473,U+548c,U+54e5,U+552f,U+5531,U+559d,U+55c6,U+55ce,U+5668,U+56b4,U+56db,U+56f0,U+570b,U+570d,U+5750,U+5766,U+5805-5806,U+5824,U+585e,U+58de,U+58eb,U+58ef,U+5931,U+5947,U+5957,U+5979,U+5982,U+5999,U+59a8,U+59b9,U+59cb,U+59d3,U+59ff,U+5a01,U+5acc,U+5b57,U+5b83,U+5b8f,U+5bae,U+5be1-5be2,U+5be9,U+5beb-5bec,U+5bf8,U+5c07,U+5c0a,U+5c0e,U+5c1a,U+5c24,U+5c3a,U+5c4b,U+5c64,U+5c6c,U+5cb8,U+5cf6,U+5d07,U+5de6,U+5de8,U+5dee,U+5df7,U+5e55,U+5e72,U+5e7d-5e7e,U+5e95,U+5eab,U+5ead,U+5ee0,U+5ee3,U+5ef6-5ef7,U+5f04,U+5f35,U+5f62,U+5f85,U+600e,U+606f,U+6084,U+61f6,U+6247,U+62b1,U+6307,U+63a2,U+63a7,U+654f,U+6696,U+66dc,U+670d,U+6717,U+671f,U+6728,U+6838,U+68d5,U+6a19,U+6b65,U+6c7a,U+6c88,U+6cbf,U+6ce5,U+6d41,U+6f02,U+7063,U+7247,U+72ac,U+7387,U+74f6,U+753a,U+767d,U+773c,U+776b,U+7834,U+793a,U+793e,U+79be,U+79d8,U+7ad9,U+7b11,U+7b49,U+7b97,U+7bc0,U+7c3e,U+7c89,U+7cbe,U+7d2b,U+7d66,U+7d71,U+7dd2,U+80a9,U+8166,U+81fa,U+8208,U+8212,U+8336,U+8449,U+8857,U+8877,U+888b,U+8907,U+898f,U+89ba,U+8a0e,U+8acb,U+8b70,U+8b80,U+8cb7,U+8def,U+8f15,U+8f38,U+8f49,U+8f5f,U+8fa6,U+904a,U+906e,U+907a,U+9084,U+912d,U+91d0,U+92ea,U+932f,U+9418,U+9644,U+9673,U+96d9,U+97f3,U+97ff,U+9808,U+985e,U+9935,U+9999,U+9b06,U+9eb5,U+9ecf}
+@font-face{font-family:"Noto Serif TC";font-style:normal;font-weight:300;font-display:swap;src:url(fonts/noto-serif-tc.300-5.e2021b9c.woff2) format("woff2");unicode-range:U+5f15,U+5f1b,U+5f69,U+5f80,U+5fa9,U+5fb5,U+5fcc,U+5feb,U+5ff5,U+602a,U+6050,U+60e0,U+60f9,U+6162,U+61b6,U+61c2,U+61c9,U+6236,U+6240,U+624d,U+6263,U+627e-627f,U+62c9,U+62cd,U+62d6,U+62ff,U+6311,U+6377,U+6392,U+63cd,U+63d2,U+63db,U+63f4,U+642d,U+64c1,U+64ca,U+64d4,U+64fa,U+64fe,U+652f,U+653b,U+6548,U+6578,U+65c1,U+65c5,U+660f,U+6625,U+6627,U+665d,U+6668,U+666e,U+6674,U+6697,U+66b1,U+66b4,U+66d6,U+66fe-66ff,U+672b,U+6795,U+67cf,U+67f3,U+6846,U+6897,U+6982,U+6995,U+69fd,U+6a02,U+6a58,U+6b20-6b21,U+6b77,U+6bb5,U+6bcd,U+6c11,U+6c1b,U+6c38,U+6cc1,U+6cdb,U+6ce1,U+6ce8,U+6d17,U+6d6a,U+6d74,U+6d89,U+6dda,U+6de1,U+6df7,U+6dfa,U+6e1b,U+6e2c,U+6e56,U+6e96,U+6eab,U+6f14,U+6f51,U+6f80,U+6f84,U+6ff1,U+716e,U+722d,U+723d,U+7248,U+7259,U+7260,U+7378,U+7384,U+7403,U+7522,U+7565,U+756b,U+758a,U+7591,U+75c5,U+75e3,U+767e,U+7686,U+76fe,U+7720,U+77db,U+77ed-77ee,U+7802,U+786f,U+788e,U+7919,U+795e,U+7968,U+7a2e,U+7a3f,U+7a97,U+7aa9,U+7af6,U+7b46,U+7b54,U+7bb1,U+7bc4,U+7d14,U+7d19,U+7d20,U+7d39,U+7d42,U+7d9c,U+7de8,U+7e55,U+7e6a,U+7f72,U+7fa4,U+7fa9,U+805a,U+80a2,U+80cc,U+8106,U+81a0,U+81c2,U+81c9,U+81f4,U+822a,U+82e5,U+8349,U+8377,U+83ab,U+8404,U+8461,U+85dd,U+85e4,U+8607,U+860a,U+86cb,U+86f9,U+8770,U+87a2,U+885b,U+886b,U+88dc-88dd,U+88f9,U+8932,U+896f,U+8986,U+89f8,U+8a5e,U+8a62,U+8a66,U+8a87,U+8a8c,U+8aa0,U+8ab2,U+8c8c,U+8ca8,U+8cbb,U+8ce4,U+8d85,U+8d95,U+8da3,U+8dd1,U+8ddd,U+8eba,U+8f03,U+8f2f,U+8fc5,U+8fce,U+9000,U+9014,U+901b,U+901f-9020,U+9023,U+9031,U+904b,U+9055,U+9059,U+9060,U+9069,U+9075,U+914d,U+9192,U+91ce-91cf,U+92b3,U+95b1,U+968a,U+96b1,U+96de,U+96e2,U+96e8,U+9732,U+975e,U+978b}
+@font-face{font-family:"Noto Serif TC";font-style:normal;font-weight:300;font-display:swap;src:url(fonts/noto-serif-tc.300-6.8e35371c.woff2) format("woff2");unicode-range:U+982d,U+9846,U+986f,U+98fc,U+98fe,U+9b27,U+9bae,U+9f4a,U+9f8d,U+ff5e}
+@font-face{font-family:"Noto Serif TC";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/noto-serif-tc.400-1.580759d3.woff2) format("woff2");unicode-range:U+20-7e,U+a9,U+b7,U+d7,U+2013-2014,U+2018-2019,U+201c-201d,U+2026,U+2192,U+2197,U+3001-3002,U+3008-3011,U+30fb,U+4e00,U+4e0a,U+4e3b,U+4e4b,U+4e86,U+4e8b,U+4eae,U+4eba,U+4ecd,U+4ee3,U+4ef6,U+4f5c,U+4f9d,U+4fc2,U+4fdd,U+5171,U+5206,U+526f,U+53ef,U+5408,U+540c,U+554f,U+5728,U+57ce,U+5916,U+591a,U+591c,U+5927,U+5b78,U+5b83,U+5b9a,U+5bb6,U+5bc6,U+5c40,U+5ddd,U+5e02,U+5e2b,U+5e38,U+5e73,U+5ea7,U+5f0f,U+6027,U+60c5,U+6162,U+6200,U+6210,U+6388,U+653e,U+6559,U+6563,U+65b9,U+65e5,U+662f,U+6642,U+66f8,U+6703,U+6709,U+6790,U+67d4,U+6848,U+68f2,U+696d,U+69cb,U+6bcf,U+6cb3,U+6cbf,U+6cd5,U+6d3b,U+6d41,U+6df1,U+6eab,U+6f2b,U+6f80,U+70ba,U+70c8,U+71b1,U+71c8,U+72ac,U+72af,U+73fe,U+7403,U+7406,U+74b0,U+751f,U+7531,U+754c,U+7684,U+76f4,U+79d8,U+7a7a,U+7cfb,U+7d14,U+7f6a,U+800c,U+81ea,U+81f3,U+8207,U+8457,U+884c,U+8857,U+8868,U+8907,U+8981,U+89aa,U+8a08,U+8a2d,U+8b66,U+8c61,U+9053,U+90fd,U+91ab,U+9577,U+958b,U+9593,U+95dc,U+9662,U+969b,U+96dc,U+975c,U+9760,U+9762,U+9867,U+98a8,U+ff01,U+ff08-ff09,U+ff0c,U+ff0e,U+ff1a-ff1b,U+ff1f}
+@font-face{font-family:"Noto Serif TC";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/noto-serif-tc.400-2.566186d7.woff2) format("woff2");unicode-range:U+25cf,U+4e0b,U+4e0d,U+4e26,U+4e2d,U+4e5f,U+4e7e,U+4e8c,U+4e91-4e92,U+4ea4,U+4eca,U+4ed6,U+4ee5,U+4efb,U+4f3c,U+4f46,U+4f4d,U+4f4f,U+4f60,U+4f86,U+4f9b,U+500b,U+5011,U+5019,U+505a,U+5099,U+5149,U+5165,U+5167-5169,U+5176-5177,U+51fa,U+5211,U+5230,U+5236,U+524d,U+52a0,U+52d5,U+52d9,U+5316,U+5340,U+5354,U+53c3,U+53ca,U+53cd,U+53d6-53d7,U+53ea,U+5403,U+540d,U+5411,U+5496,U+54c1,U+54e1,U+5546,U+5561,U+559c,U+55ae,U+56de,U+56e0,U+56fa,U+5708,U+5730,U+576a,U+578b,U+57df,U+57f7,U+5834,U+5929-592a,U+597d,U+5b50,U+5b58,U+5b85,U+5b89,U+5b8c,U+5ba2,U+5ba4,U+5bb9,U+5be6,U+5c08,U+5c0d,U+5c0f,U+5c11,U+5c31,U+5c45,U+5de5,U+5df1-5df2,U+5e36,U+5e8a,U+5e97,U+5ea6,U+5eda,U+5efa,U+5f71,U+5f7c,U+5f88,U+5f8b-5f8c,U+5f90,U+5f97,U+5f9e,U+5fc3,U+5fc5,U+610f,U+611b,U+611f,U+614b,U+6163,U+6211,U+6216,U+623f,U+628a,U+6301,U+63a1,U+63a5,U+63d0,U+64da,U+651d,U+6539,U+6574,U+6587,U+6599,U+65b0,U+65bc,U+660e,U+6613,U+664f,U+66f4,U+6700,U+671d,U+672a,U+672c,U+675c,U+6797,U+679c,U+67e5,U+683c,U+684c,U+695a,U+6a21,U+6a5f,U+6a94,U+6aa2,U+6ac3,U+6b0a,U+6b61-6b64,U+6b72,U+6bd4,U+6bef,U+6c34,U+6c40,U+6c42,U+6c92,U+6c99,U+6d04,U+6d88,U+6de8,U+6e05,U+6e38,U+6f64,U+7136,U+7167,U+719f,U+7269,U+7368,U+73ed,U+7528,U+7559,U+7576,U+767c,U+76f8,U+770b,U+771f,U+77e5,U+78ba,U+79c1,U+7a0b,U+7a31,U+7a69,U+7a81,U+7acb,U+7b2c,U+7c21,U+7d00,U+7d04,U+7d50,U+7d93,U+7dda,U+7e7c,U+7e8c,U+7fd2,U+8001,U+8005,U+805e,U+8077,U+80fd,U+81e5,U+8272,U+843d,U+85cf,U+88ab,U+88e1,U+898b,U+89d2,U+89e3,U+8a00,U+8a0a,U+8a71,U+8a8d,U+8aaa,U+8abf,U+8ac7,U+8b58,U+8b77,U+8b8a,U+8b93,U+8ca0,U+8cac,U+8cc7,U+8d70,U+8d77,U+8eab,U+8faf,U+8fd1,U+9019-901a,U+9032,U+904e,U+9072,U+90a3,U+90e8,U+91cd,U+9304,U+9650,U+96a8,U+96bb,U+96c6,U+96e3,U+96fb,U+9700,U+9801,U+984c,U+98df,U+98ef,U+990a,U+9910,U+9928,U+9ad4,U+9ad8,U+9aee,U+9ebc,U+9ed1,U+9ede}
+@font-face{font-family:"Noto Serif TC";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/noto-serif-tc.400-3.daf39e01.woff2) format("woff2");unicode-range:U+c9,U+2605,U+4e01,U+4ec0,U+4f0f,U+4f38,U+4fbf,U+5047,U+50b3,U+50f9,U+5147,U+516c,U+5229,U+5256,U+52a9,U+5341,U+5348,U+5357,U+5373,U+53bb,U+53c9,U+53cb,U+53e6,U+53f8,U+54ea,U+555f,U+570b,U+5712,U+5750,U+5824,U+5883,U+59cb,U+5acc,U+5bdf,U+5c55,U+5c6c,U+5df7,U+5e03,U+5e74,U+5ead,U+5ef6,U+5f80,U+5fd8,U+6084,U+60f3,U+61b6,U+624b,U+62c9,U+6377,U+63a2,U+63a8,U+63cd,U+63db,U+653b,U+6545,U+660f,U+6627,U+666e,U+6697,U+66d6,U+66ff,U+670b,U+672b,U+6838,U+6a01,U+6a19,U+6b65,U+6b77,U+6bb5,U+6c11,U+6c38,U+6c7a,U+6e56,U+6e96,U+6f14,U+7063,U+71df,U+722d,U+731c,U+73a9,U+751c,U+753a,U+7565,U+758a,U+7591,U+767e,U+7686,U+76ee,U+76fe,U+77db,U+7834,U+793a,U+7a3f,U+7af6,U+7b46,U+7b49,U+7b54,U+7bc9,U+7c73,U+7d22,U+7d71,U+7d9c,U+7e3d,U+7f72,U+8106,U+8166,U+81fa,U+820a,U+8349,U+8607,U+8853,U+888b,U+8a18,U+8a5e,U+8a62,U+8b49,U+8ca8,U+8cb7,U+8d95,U+8def,U+8eca,U+8f15,U+8f38,U+8f5f,U+8fa6,U+9014,U+901b,U+9020,U+9031,U+904b,U+9060,U+9084,U+9152,U+932f,U+9451,U+9644,U+9a57,U+9eb5,U+ff0b,U+ff5e}
+@font-face{font-family:"Noto Serif TC";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/noto-serif-tc.400-4.9ffc3cf1.woff2) format("woff2");unicode-range:U+4e09,U+4e94,U+4eab,U+4efd,U+4f4e,U+4f7f,U+4fd0,U+4fe1,U+4fee,U+504f,U+505c,U+5076,U+5145,U+5148,U+517c,U+518d,U+51b7,U+51e0,U+5224-5225,U+5247,U+529b,U+534a,U+5360,U+537b,U+539f,U+53eb,U+5404,U+548c,U+559d,U+55ce,U+5634,U+56f0,U+57fa,U+5b57,U+5b88,U+5b98,U+5bec,U+5c07,U+5c24,U+5ef3,U+5f35,U+5f62,U+5f85,U+600e,U+6089,U+6247,U+6280,U+63a7,U+6536,U+653f,U+65b7,U+665a,U+6696,U+671f,U+6728,U+6750,U+676f,U+6771,U+67b6,U+689d,U+68d5,U+6905,U+6a23,U+6c23,U+6e9d,U+6f02,U+7070,U+7169,U+723e,U+7247,U+72c0,U+7387,U+751a,U+773c,U+7761,U+793e,U+7ad9,U+7b97,U+7ba1,U+7bc0,U+7c3e,U+7d30,U+7d66,U+7dad,U+7dd2,U+7f6e,U+8208,U+8212,U+8336,U+8449,U+8490,U+8655,U+885d,U+8863,U+8877,U+897f,U+8996,U+89ba,U+8b80,U+8c93,U+8cea,U+8de8,U+8f49,U+9054,U+906e,U+91d0,U+92ea,U+9580,U+963f,U+9673,U+96d9,U+97f3,U+9808,U+9935,U+9b06,U+9ebb,U+ff0f}
+@font-face{font-family:"Noto Serif TC";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/noto-serif-tc.400-5.ce275947.woff2) format("woff2");unicode-range:U+5075,U+56b4,U+5bae,U+5c0e,U+5d07,U+5e7d,U+61c2,U+627f,U+6307,U+64d4,U+6578,U+66b4,U+6ce5,U+6d6a,U+6de1,U+7248,U+776b,U+7814,U+79be,U+7a76,U+7cbe,U+7de8,U+860a,U+8a0e,U+8a87,U+8ab2,U+8ad6,U+8cbb,U+8ddd,U+8f2f,U+96e2,U+9732,U+986f,U+98fc,U+9ed8}
+@font-face{font-family:"Noto Serif TC";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/noto-serif-tc.400-6.be4613ea.woff2) format("woff2");unicode-range:U+4e45,U+4e82,U+4ea1,U+5065,U+512a,U+51b0,U+537f,U+53e3,U+53f3,U+5410,U+5468,U+5668,U+5805,U+585e,U+5957,U+59ff,U+5be2,U+5beb,U+5e72,U+5fb5,U+606f,U+61c9,U+61f6,U+627e,U+6392,U+63d2,U+63f4,U+64fa,U+64fe,U+652f,U+654f,U+670d,U+69fd,U+6a02,U+6b7b,U+6bcd,U+6c88,U+6ce1,U+6d17,U+6d74,U+6d89,U+6dda,U+716e,U+75c5,U+75e3,U+7802,U+7a2e,U+7a97,U+7bb1,U+7d20,U+7d39,U+7d42,U+80cc,U+81c9,U+81f4,U+82e5,U+8377,U+85dd,U+85e4,U+86cb,U+86f9,U+885b,U+886b,U+88dc,U+8932,U+896f,U+8a31,U+8ce4,U+8eba,U+9055,U+9059,U+907a,U+92b3,U+96de,U+982d,U+9846,U+9f4a}
+@font-face{font-family:"Noto Serif TC";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/noto-serif-tc.400-7.17c79354.woff2) format("woff2");unicode-range:U+2194,U+4e9b,U+4f30,U+4f34,U+4fb6-4fb7,U+516d,U+51cc,U+5237,U+523b,U+5269,U+5370,U+53e4,U+5438,U+5473,U+5531,U+5584,U+58eb,U+5999,U+5a01,U+5bbf,U+5c0a,U+5dee,U+5e7e,U+5eab,U+5f04,U+5f15,U+5f1b,U+5f69,U+5fa9,U+5fcc,U+5ff5,U+6050,U+624d,U+62d6,U+62ff,U+64c1,U+65c1,U+65c5,U+6668,U+66b1,U+6846,U+6982,U+6c1b,U+6cc1,U+6cdb,U+6df7,U+6e1b,U+7246,U+7259,U+74f6,U+77ee,U+795e,U+7aa9,U+7c89,U+7d2b,U+7fa4,U+7fa9,U+805a,U+80a9,U+81a0,U+83ab,U+8404,U+8461,U+8770,U+8a55,U+8aa0,U+8acb,U+8b70,U+8c8c,U+8da3,U+8e0f,U+8f03,U+8fa8,U+8fce,U+9069,U+9080,U+95b1,U+978b,U+97ff,U+9818,U+98fe,U+9999,U+9bae,U+9f8d}
+@font-face{font-family:"Noto Serif TC";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/noto-serif-tc.400-8.c07d8c19.woff2) format("woff2");unicode-range:U+4e08,U+4e14,U+4e88,U+4f11,U+4f54-4f55,U+5074,U+50be,U+50c5,U+50cf,U+5144,U+516b,U+5207,U+523a,U+5283,U+52e4,U+5305,U+5319,U+542b,U+5433,U+54e5,U+552f,U+55c6,U+56db,U+570d,U+5716,U+5766,U+5806,U+58de,U+58ef,U+5931,U+5947,U+5979,U+59a8,U+59b9,U+59d1,U+59d3,U+5b8f,U+5be1,U+5be9,U+5bf8,U+5c1a,U+5c3a,U+5c4b,U+5c64,U+5cf6,U+5de6,U+5de8,U+5e55,U+5e95,U+5ee0,U+5ef7,U+5feb,U+602a,U+60e0,U+60f9,U+6236,U+6240,U+6253,U+6263,U+62b1,U+62c6,U+62cd,U+6311,U+642d,U+64ca,U+6548,U+65bd,U+6674,U+66dc,U+66fe,U+6717,U+6795,U+67cf,U+6897,U+6a58,U+6b20-6b21,U+6ce8,U+6dfa,U+6e2c,U+6f51,U+723d,U+7260,U+7267,U+7378,U+7384,U+7522,U+756b,U+77ed,U+788e,U+7919,U+7968,U+7b11,U+7bc4,U+7d19,U+7e55,U+7e6a,U+80a2,U+81c2,U+822a,U+8463,U+87a2,U+88dd,U+88f9,U+8986,U+898f,U+89f8,U+8a66,U+8a8c,U+8d85,U+8dd1,U+8fc5,U+9000,U+901f,U+9023,U+9075,U+912d,U+914d,U+91cf,U+9396,U+9418,U+9470,U+967d,U+96b1,U+9752,U+975e,U+985e,U+9b27,U+9ecf}
+@font-face{font-family:"Noto Serif TC";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/noto-serif-tc.400-9.fe8e61c3.woff2) format("woff2");unicode-range:U+5141,U+5982,U+5cb8,U+5ee3,U+6625,U+665d,U+67f3,U+6995,U+6f84,U+6ff1,U+767d,U+7720,U+786f,U+8b0a,U+8ddf,U+904a,U+9192,U+91ce,U+966a,U+968a,U+96e8,U+ff5c}
+@font-face{font-family:"Noto Serif TC";font-style:normal;font-weight:500;font-display:swap;src:url(fonts/noto-serif-tc.500-1.34856466.woff2) format("woff2");unicode-range:U+4e91,U+4eba,U+4f55,U+5730,U+57ce,U+5982,U+5ddd,U+5e02,U+5f90,U+65bc,U+664f,U+672a,U+6797,U+68f2,U+6c40,U+6d04,U+6e38,U+7267,U+7269,U+73a9,U+7c21,U+904a,U+9072,U+95dc,U+967d,U+9ede}
+@font-face{font-family:"Noto Serif TC";font-style:normal;font-weight:500;font-display:swap;src:url(fonts/noto-serif-tc.500-2.613e6519.woff2) format("woff2");unicode-range:U+20-7e,U+a9,U+b7,U+d7,U+2013-2014,U+2018-2019,U+201c-201d,U+2026,U+4e2d,U+4e8b,U+4f4f,U+516c,U+5211,U+5340,U+534a,U+5357,U+53f8,U+5546,U+554f,U+5708,U+5712,U+5834,U+5883,U+5927,U+5b78,U+5b85,U+5b89,U+5ba4,U+5bdf,U+5c40,U+5cb8,U+5e97,U+5ee3,U+5f8c,U+5fc3,U+623f,U+6625,U+665d,U+66f8,U+67f3,U+6995,U+6c34,U+6cb3,U+6cd5,U+6f84,U+6ff1,U+74b0,U+751c,U+753a,U+767d,U+7720,U+786f,U+79be,U+8b66,U+9192,U+91ab,U+91ce,U+968a,U+96e8,U+9752,U+9867,U+9eb5,U+ff5c}
+@font-face{font-family:"Noto Serif TC";font-style:normal;font-weight:500;font-display:swap;src:url(fonts/noto-serif-tc.500-3.cb259316.woff2) format("woff2");unicode-range:U+2192,U+2197,U+25cf,U+2605,U+3001-3002,U+3008-3011,U+30fb,U+4e00,U+4e0a-4e0b,U+4e0d,U+4e26,U+4e3b,U+4e4b,U+4e5f,U+4e86,U+4ea4,U+4eca,U+4ecd,U+4ed6,U+4ee3,U+4ee5,U+4ef6,U+4efb,U+4f46,U+4f4d,U+4f5c,U+4f60,U+4f7f,U+4f86,U+4f9b,U+4f9d,U+4fc2,U+4fdd,U+500b,U+5149,U+5165,U+5171,U+5176-5177,U+51fa,U+5206,U+5225,U+5230,U+526f,U+52d5,U+5354,U+539f,U+53ca-53cb,U+53cd,U+53ea,U+53ef,U+5408,U+540c-540d,U+5496,U+54c1,U+54e1,U+5561,U+559c,U+55ae,U+56fa,U+5716,U+5728,U+578b,U+5916,U+591a,U+597d,U+5b50,U+5b8c,U+5b9a,U+5ba2,U+5bb6,U+5bc6,U+5be6,U+5c08,U+5c0d,U+5c0f,U+5de5,U+5df1,U+5e2b,U+5e36,U+5e38,U+5e73,U+5e8a,U+5ea6,U+5efa,U+5f0f,U+5f88,U+5f97,U+5f9e,U+6027,U+60c5,U+611b,U+611f,U+6163,U+6200,U+6210-6211,U+6216,U+6301,U+63a5,U+63d0,U+64da,U+6539,U+653e,U+6559,U+6574,U+6599,U+65b9,U+660e,U+662f,U+6642,U+66f4,U+6703,U+6709,U+672c,U+676f,U+6790,U+679c,U+67e5,U+6848,U+689d,U+696d,U+6a94,U+6b61,U+6b63,U+6b72,U+6bd4,U+6c42,U+6c92,U+6c99,U+6d3b,U+6df1,U+6f64,U+70ba,U+71b1,U+72af,U+7368,U+73ed,U+73fe,U+7406,U+751f,U+7528,U+7531,U+7559,U+767c,U+7684,U+76f4,U+76f8,U+770b,U+771f,U+78ba,U+79c1,U+7a0b,U+7a7a,U+7acb,U+7d00,U+7d93,U+7dda,U+7e8c,U+7f6a,U+7fd2,U+800c,U+80fd,U+81ea,U+8207,U+8272,U+843d,U+8457,U+8463,U+85cf,U+884c,U+8868,U+88e1,U+8981,U+8996,U+89aa,U+89e3,U+8a08,U+8a2d,U+8a71,U+8a8d,U+8aaa,U+8abf,U+8b49,U+8ca0,U+8cac,U+8cc7,U+8d77,U+8fd1,U+9019-901a,U+9032,U+9053,U+90fd,U+9152,U+91cd,U+9304,U+9577,U+9580,U+958b,U+9593,U+963f,U+969b,U+9700,U+9762,U+984c,U+98df,U+9ad8,U+9ed1,U+ff01,U+ff08-ff09,U+ff0c,U+ff0e,U+ff1a-ff1b,U+ff1f}
+@font-face{font-family:"Noto Serif TC";font-style:normal;font-weight:500;font-display:swap;src:url(fonts/noto-serif-tc.500-4.06ad0919.woff2) format("woff2");unicode-range:U+c9,U+4e7e,U+4e8c,U+4e92,U+4e94,U+4eab,U+4eae,U+4f30,U+4f3c,U+4fee,U+5011,U+5019,U+505a,U+505c,U+5076,U+5099,U+5145,U+5148,U+5167-5169,U+518d,U+51b7,U+5224,U+5236,U+5247,U+524d,U+5256,U+52a0,U+52a9,U+52d9,U+5316,U+5319,U+5341,U+5373,U+53bb,U+53c3,U+53d6-53d7,U+5403,U+5411,U+54ea,U+555f,U+5584,U+5634,U+56de,U+56e0,U+576a,U+57df,U+57f7,U+57fa,U+591c,U+5929-592a,U+59d1,U+5b58,U+5b88,U+5b98,U+5bb9,U+5bbf,U+5c11,U+5c31,U+5c45,U+5c55,U+5df2,U+5e03,U+5e74,U+5ea7,U+5eda,U+5ef3,U+5f71,U+5f7c,U+5f8b,U+5fc5,U+5fd8,U+6089,U+60f3,U+610f,U+614b,U+624b,U+6253,U+6280,U+628a,U+6388,U+63a1,U+63a8,U+651d,U+6536,U+653f,U+6545,U+6563,U+6587,U+65b0,U+65b7,U+65bd,U+65e5,U+6613,U+665a,U+6700,U+670b,U+671d,U+6750,U+675c,U+6771,U+67b6,U+67d4,U+683c,U+684c,U+6905,U+695a,U+69cb,U+6a01,U+6a21,U+6a23,U+6a5f,U+6aa2,U+6ac3,U+6b0a,U+6b62,U+6b64,U+6b7b,U+6bcf,U+6bef,U+6c23,U+6d88,U+6de8,U+6e05,U+6e9d,U+6f2b,U+7070,U+70c8,U+7136,U+7167,U+7169,U+719f,U+71c8,U+71df,U+723e,U+72c0,U+731c,U+751a,U+754c,U+7576,U+76ee,U+7761,U+77e5,U+7814,U+7a31,U+7a69,U+7a76,U+7a81,U+7b2c,U+7ba1,U+7bc9,U+7c73,U+7cfb,U+7d04,U+7d22,U+7d30,U+7d50,U+7dad,U+7e3d,U+7e7c,U+7f6e,U+8001,U+8005,U+805e,U+8077,U+81e5,U+81f3,U+820a,U+8490,U+8655,U+8853,U+885d,U+8863,U+88ab,U+897f,U+898b,U+89d2,U+8a00,U+8a0a,U+8a18,U+8a55,U+8ac7,U+8ad6,U+8b58,U+8b77,U+8b8a,U+8b93,U+8c61,U+8c93,U+8cea,U+8d70,U+8de8,U+8e0f,U+8eab,U+8eca,U+8fa8,U+8faf,U+904e,U+9054,U+9080,U+90a3,U+90e8,U+9396,U+9451,U+9470,U+9650,U+9662,U+96a8,U+96bb,U+96c6,U+96dc,U+96e3,U+96fb,U+975c,U+9760,U+9801,U+9818,U+98a8,U+98ef,U+9910,U+9928,U+9a57,U+9ad4,U+9aee,U+9ebc,U+9ed8,U+ff0b}
+@font-face{font-family:"Noto Serif TC";font-style:normal;font-weight:500;font-display:swap;src:url(fonts/noto-serif-tc.500-5.e9de550c.woff2) format("woff2");unicode-range:U+2194,U+4e01,U+4e08-4e09,U+4e14,U+4e45,U+4e82,U+4e88,U+4e9b,U+4ea1,U+4ec0,U+4efd,U+4f0f,U+4f11,U+4f34,U+4f38,U+4f4e,U+4f54,U+4fb6-4fb7,U+4fbf,U+4fd0,U+4fe1,U+5047,U+504f,U+5065,U+5074-5075,U+50b3,U+50be,U+50c5,U+50cf,U+50f9,U+512a,U+5141,U+5144,U+5147,U+516b,U+516d,U+517c,U+51b0,U+51cc,U+51e0,U+5207,U+5229,U+5237,U+523a-523b,U+5269,U+5283,U+529b,U+52e4,U+5305,U+5348,U+5360,U+5370,U+537b,U+537f,U+53c9,U+53e3-53e4,U+53e6,U+53eb,U+53f3,U+5404,U+5410,U+542b,U+5433,U+5438,U+5468,U+5473,U+548c,U+54e5,U+552f,U+5531,U+559d,U+55c6,U+55ce,U+5668,U+56b4,U+56db,U+56f0,U+570b,U+570d,U+5750,U+5766,U+5805-5806,U+5824,U+585e,U+58de,U+58eb,U+58ef,U+5931,U+5947,U+5957,U+5979,U+5999,U+59a8,U+59b9,U+59cb,U+59d3,U+59ff,U+5a01,U+5acc,U+5b57,U+5b83,U+5b8f,U+5bae,U+5be1-5be2,U+5be9,U+5beb-5bec,U+5bf8,U+5c07,U+5c0a,U+5c0e,U+5c1a,U+5c24,U+5c3a,U+5c4b,U+5c64,U+5c6c,U+5cf6,U+5d07,U+5e7d,U+5ead,U+5ef7,U+5f35,U+5f62,U+5f85,U+600e,U+606f,U+6084,U+61f6,U+6247,U+62b1,U+62c6,U+6307,U+63a2,U+63a7,U+654f,U+6696,U+66dc,U+670d,U+6717,U+671f,U+6728,U+6838,U+68d5,U+6a19,U+6b65,U+6c7a,U+6c88,U+6cbf,U+6ce5,U+6d41,U+6f02,U+7063,U+7246-7247,U+72ac,U+7387,U+74f6,U+773c,U+776b,U+7834,U+793a,U+793e,U+79d8,U+7ad9,U+7b11,U+7b49,U+7b97,U+7bc0,U+7c3e,U+7c89,U+7cbe,U+7d2b,U+7d66,U+7d71,U+7dd2,U+80a9,U+8166,U+81fa,U+8208,U+8212,U+8336,U+8449,U+8857,U+8877,U+888b,U+8907,U+898f,U+89ba,U+8a0e,U+8a31,U+8acb,U+8b70,U+8b80,U+8cb7,U+8def,U+8f15,U+8f38,U+8f49,U+8f5f,U+8fa6,U+906e,U+907a,U+9084,U+912d,U+91d0,U+92ea,U+932f,U+9418,U+9644,U+9673,U+96d9,U+97f3,U+97ff,U+9808,U+985e,U+990a,U+9935,U+9999,U+9b06,U+9ebb,U+9ecf,U+ff0f}
+@font-face{font-family:"Noto Serif TC";font-style:normal;font-weight:500;font-display:swap;src:url(fonts/noto-serif-tc.500-6.7011fa8b.woff2) format("woff2");unicode-range:U+5de6,U+5de8,U+5dee,U+5df7,U+5e55,U+5e72,U+5e7e,U+5e95,U+5eab,U+5ee0,U+5ef6,U+5f04,U+5f15,U+5f1b,U+5f69,U+5f80,U+5fa9,U+5fb5,U+5fcc,U+5feb,U+5ff5,U+602a,U+6050,U+60e0,U+60f9,U+6162,U+61b6,U+61c2,U+61c9,U+6236,U+6240,U+624d,U+6263,U+627e-627f,U+62c9,U+62cd,U+62d6,U+62ff,U+6311,U+6377,U+6392,U+63cd,U+63d2,U+63db,U+63f4,U+642d,U+64c1,U+64ca,U+64d4,U+64fa,U+64fe,U+652f,U+653b,U+6548,U+6578,U+65c1,U+65c5,U+660f,U+6627,U+6668,U+666e,U+6674,U+6697,U+66b1,U+66b4,U+66d6,U+66fe-66ff,U+672b,U+6795,U+67cf,U+6846,U+6897,U+6982,U+69fd,U+6a02,U+6a58,U+6b20-6b21,U+6b77,U+6bb5,U+6bcd,U+6c11,U+6c1b,U+6c38,U+6cc1,U+6cdb,U+6ce1,U+6ce8,U+6d17,U+6d6a,U+6d74,U+6d89,U+6dda,U+6de1,U+6df7,U+6dfa,U+6e1b,U+6e2c,U+6e56,U+6e96,U+6eab,U+6f14,U+6f51,U+6f80,U+716e,U+722d,U+723d,U+7248,U+7259,U+7260,U+7378,U+7384,U+7403,U+7522,U+7565,U+756b,U+758a,U+7591,U+75c5,U+75e3,U+767e,U+7686,U+76fe,U+77db,U+77ed-77ee,U+7802,U+788e,U+7919,U+795e,U+7968,U+7a2e,U+7a3f,U+7a97,U+7aa9,U+7af6,U+7b46,U+7b54,U+7bb1,U+7bc4,U+7d14,U+7d19,U+7d20,U+7d39,U+7d42,U+7d9c,U+7de8,U+7e55,U+7e6a,U+7f72,U+7fa4,U+7fa9,U+805a,U+80a2,U+80cc,U+8106,U+81a0,U+81c2,U+81c9,U+81f4,U+822a,U+82e5,U+8349,U+8377,U+83ab,U+8404,U+8461,U+85dd,U+85e4,U+8607,U+860a,U+86cb,U+86f9,U+8770,U+87a2,U+885b,U+886b,U+88dc-88dd,U+88f9,U+8932,U+896f,U+8986,U+89f8,U+8a5e,U+8a62,U+8a66,U+8a87,U+8a8c,U+8aa0,U+8ab2,U+8b0a,U+8c8c,U+8ca8,U+8cbb,U+8ce4,U+8d85,U+8d95,U+8da3,U+8dd1,U+8ddd,U+8ddf,U+8eba,U+8f03,U+8f2f,U+8fc5,U+8fce,U+9000,U+9014,U+901b,U+901f-9020,U+9023,U+9031,U+904b,U+9055,U+9059,U+9060,U+9069,U+9075,U+914d,U+91cf,U+92b3,U+95b1,U+966a,U+96b1,U+96de,U+96e2}
+@font-face{font-family:"Noto Serif TC";font-style:normal;font-weight:500;font-display:swap;src:url(fonts/noto-serif-tc.500-7.f5b82eac.woff2) format("woff2");unicode-range:U+9732,U+975e,U+978b,U+982d,U+9846,U+986f,U+98fc,U+98fe,U+9b27,U+9bae,U+9f4a,U+9f8d,U+ff5e}
+@font-face{font-family:"Noto Serif TC";font-style:normal;font-weight:700;font-display:swap;src:url(fonts/noto-serif-tc.700-1.b088e100.woff2) format("woff2");unicode-range:U+4e91,U+5ddd,U+5e02,U+5f90,U+664f,U+672a,U+6797,U+68f2,U+6c40,U+6d04,U+6e38,U+7267,U+7c21,U+9072,U+967d}
+@font-face{font-family:"Noto Serif TC";font-style:normal;font-weight:700;font-display:swap;src:url(fonts/noto-serif-tc.700-2.c4a631b0.woff2) format("woff2");unicode-range:U+20-7e,U+a9,U+b7,U+d7,U+2013-2014,U+2018-2019,U+201c-201d,U+2026}
+@font-face{font-family:"Noto Serif TC";font-style:normal;font-weight:700;font-display:swap;src:url(fonts/noto-serif-tc.700-3.5378fcd9.woff2) format("woff2");unicode-range:U+2192,U+2197,U+25cf,U+2605,U+3001-3002,U+3008-3011,U+30fb,U+4e00,U+4e0a-4e0b,U+4e0d,U+4e26,U+4e2d,U+4e3b,U+4e4b,U+4e5f,U+4e86,U+4e8b,U+4eba,U+4eca,U+4ecd,U+4ed6,U+4ee3,U+4ee5,U+4ef6,U+4efb,U+4f46,U+4f4f,U+4f5c,U+4f60,U+4f7f,U+4f86,U+4f9b,U+4f9d,U+4fc2,U+4fdd,U+500b,U+5165,U+5171,U+5176-5177,U+51fa,U+5206,U+5211,U+5230,U+526f,U+52d5,U+5340,U+5354,U+53ca,U+53ea,U+53ef,U+5408,U+540c,U+5496,U+54c1,U+54e1,U+5546,U+554f,U+5561,U+559c,U+55ae,U+56fa,U+5716,U+5728,U+5730,U+578b,U+57ce,U+5834,U+5883,U+5916,U+591a,U+5927,U+597d,U+5b50,U+5b78,U+5b85,U+5b89,U+5b8c,U+5b9a,U+5ba2,U+5bb6,U+5bc6,U+5be6,U+5c08,U+5c0d,U+5c0f,U+5de5,U+5df1,U+5e2b,U+5e36,U+5e38,U+5e73,U+5e8a,U+5e97,U+5ea6,U+5efa,U+5f0f,U+5f88,U+5f8c,U+5f97,U+5f9e,U+6027,U+60c5,U+611b,U+611f,U+6163,U+6200,U+6210-6211,U+6216,U+623f,U+6301,U+63a5,U+63d0,U+6539,U+653e,U+6559,U+6574,U+6599,U+65b9,U+65bc,U+662f,U+6642,U+66f4,U+66f8,U+6703,U+6709,U+672c,U+6790,U+67e5,U+6848,U+696d,U+6a94,U+6b61,U+6b63,U+6b72,U+6c34,U+6c42,U+6cd5,U+6d3b,U+6df1,U+70ba,U+7269,U+72af,U+7368,U+73ed,U+73fe,U+7406,U+74b0,U+751f,U+7528,U+7531,U+7559,U+767c,U+7684,U+76f4,U+76f8,U+770b,U+771f,U+79c1,U+7a7a,U+7acb,U+7d00,U+7d93,U+7dda,U+7f6a,U+800c,U+80fd,U+81ea,U+8207,U+8272,U+8457,U+884c,U+8868,U+88e1,U+8981,U+89aa,U+89e3,U+8a08,U+8a2d,U+8a71,U+8a8d,U+8aaa,U+8abf,U+8b66,U+8cac,U+8cc7,U+8d77,U+9019-901a,U+9032,U+9053,U+90fd,U+9152,U+91ab,U+91cd,U+9304,U+9577,U+9580,U+958b,U+9593,U+95dc,U+963f,U+969b,U+9700,U+9762,U+9867,U+9ad8,U+9ed1,U+9ede,U+ff01,U+ff08-ff09,U+ff0c,U+ff0e,U+ff1a-ff1b,U+ff1f,U+ff5c}
+@font-face{font-family:"Noto Serif TC";font-style:normal;font-weight:700;font-display:swap;src:url(fonts/noto-serif-tc.700-4.74fd827f.woff2) format("woff2");unicode-range:U+c9,U+4e7e,U+4e8c,U+4e92,U+4e94,U+4ea4,U+4eab,U+4eae,U+4f30,U+4f3c,U+4f4d,U+4f55,U+4fee,U+5011,U+5019,U+505a,U+505c,U+5076,U+5099,U+5145,U+5148-5149,U+5167-5169,U+516c,U+518d,U+51b7,U+5224-5225,U+5236,U+5247,U+524d,U+5256,U+52a0,U+52a9,U+52d9,U+5316,U+5319,U+5341,U+534a,U+5373,U+539f,U+53bb,U+53c3,U+53cb,U+53cd,U+53d6-53d7,U+53f8,U+5403,U+540d,U+5411,U+54ea,U+555f,U+5584,U+5634,U+56de,U+56e0,U+5708,U+5712,U+576a,U+57df,U+57f7,U+57fa,U+591c,U+5929-592a,U+59d1,U+5b58,U+5b88,U+5b98,U+5ba4,U+5bb9,U+5bbf,U+5bdf,U+5c11,U+5c31,U+5c40,U+5c45,U+5c55,U+5df2,U+5e03,U+5e74,U+5ea7,U+5eda,U+5ef3,U+5f71,U+5f7c,U+5f8b,U+5fc3,U+5fc5,U+5fd8,U+6089,U+60f3,U+610f,U+614b,U+624b,U+6253,U+6280,U+628a,U+6388,U+63a1,U+63a8,U+64da,U+651d,U+6536,U+653f,U+6545,U+6563,U+6587,U+65b0,U+65b7,U+65bd,U+65e5,U+660e,U+6613,U+665a,U+6700,U+670b,U+671d,U+6750,U+675c,U+676f,U+6771,U+679c,U+67b6,U+67d4,U+683c,U+684c,U+689d,U+6905,U+695a,U+69cb,U+6a01,U+6a21,U+6a23,U+6aa2,U+6ac3,U+6b64,U+6bcf,U+6bd4,U+6c92,U+6c99,U+6cb3,U+6e05,U+6e9d,U+6f2b,U+6f64,U+7070,U+7136,U+7167,U+719f,U+71b1,U+71c8,U+723e,U+731c,U+73a9,U+751c,U+754c,U+7576,U+7761,U+77e5,U+78ba,U+7a0b,U+7a31,U+7a69,U+7a81,U+7b2c,U+7ba1,U+7d04,U+7d22,U+7d50,U+7dad,U+7e7c,U+7e8c,U+7f6e,U+7fd2,U+8001,U+8005,U+805e,U+81e5,U+81f3,U+843d,U+8463,U+85cf,U+8655,U+88ab,U+897f,U+898b,U+8996,U+89d2,U+8a00,U+8a18,U+8ac7,U+8b49,U+8b58,U+8b8a,U+8b93,U+8c61,U+8c93,U+8ca0,U+8cea,U+8d70,U+8eab,U+8fd1,U+90a3,U+90e8,U+9396,U+9451,U+9650,U+9662,U+96a8,U+96c6,U+96e3,U+96fb,U+975c,U+9760,U+9801,U+984c,U+98a8,U+98df,U+9910,U+9928,U+9a57,U+9ad4,U+9aee,U+9ebc,U+9ed8,U+ff0b}
+@font-face{font-family:"Noto Serif TC";font-style:normal;font-weight:700;font-display:swap;src:url(fonts/noto-serif-tc.700-5.685864b6.woff2) format("woff2");unicode-range:U+2194,U+4e01,U+4e08-4e09,U+4e14,U+4e45,U+4e82,U+4e88,U+4e9b,U+4ea1,U+4ec0,U+4efd,U+4f0f,U+4f11,U+4f34,U+4f38,U+4f4e,U+4f54,U+4fb6-4fb7,U+4fbf,U+4fd0,U+4fe1,U+5047,U+504f,U+5065,U+5074-5075,U+50b3,U+50be,U+50c5,U+50cf,U+50f9,U+512a,U+5141,U+5144,U+5147,U+516b,U+516d,U+517c,U+51b0,U+51cc,U+51e0,U+5207,U+5229,U+5283,U+529b,U+5305,U+5348,U+5357,U+5360,U+537b,U+53e6,U+53eb,U+5404,U+5433,U+548c,U+559d,U+55ce,U+56b4,U+56f0,U+570b,U+5750,U+5982,U+59b9,U+59cb,U+5acc,U+5b57,U+5b83,U+5bae,U+5bec,U+5c07,U+5c0e,U+5c24,U+5c4b,U+5cf6,U+5e7d,U+5ead,U+5ef7,U+5f35,U+5f62,U+5f85,U+600e,U+606f,U+6084,U+61f6,U+6247,U+62b1,U+62c6,U+6307,U+63a2,U+63a7,U+654f,U+6696,U+66dc,U+670d,U+6717,U+671f,U+6728,U+6838,U+68d5,U+6a19,U+6a5f,U+6b0a,U+6b62,U+6b65,U+6b7b,U+6bef,U+6c23,U+6c7a,U+6c88,U+6cbf,U+6ce5,U+6d41,U+6d88,U+6de8,U+6f02,U+7063,U+70c8,U+7169,U+71df,U+7246-7247,U+72ac,U+72c0,U+7387,U+74f6,U+751a,U+753a,U+767d,U+76ee,U+773c,U+776b,U+7814,U+7834,U+793a,U+793e,U+79be,U+79d8,U+7a76,U+7ad9,U+7b11,U+7b49,U+7b97,U+7bc0,U+7bc9,U+7c3e,U+7c73,U+7c89,U+7cbe,U+7cfb,U+7d2b,U+7d30,U+7d66,U+7d71,U+7dd2,U+7e3d,U+8077,U+80a9,U+8166,U+81fa,U+8208,U+820a,U+8212,U+8336,U+8449,U+8490,U+8853,U+8857,U+885d,U+8863,U+8877,U+888b,U+8907,U+898f,U+89ba,U+8a0a,U+8a0e,U+8a31,U+8a55,U+8acb,U+8ad6,U+8b70,U+8b77,U+8b80,U+8cb7,U+8de8,U+8def,U+8e0f,U+8eca,U+8f15,U+8f38,U+8f49,U+8f5f,U+8fa6,U+8fa8,U+8faf,U+904a,U+904e,U+9054,U+906e,U+907a,U+9080,U+9084,U+912d,U+91d0,U+92ea,U+932f,U+9418,U+9470,U+9644,U+9673,U+96bb,U+96d9,U+96dc,U+9752,U+97f3,U+97ff,U+9808,U+9818,U+985e,U+98ef,U+990a,U+9935,U+9999,U+9b06,U+9eb5,U+9ebb,U+9ecf,U+ff0f}
+@font-face{font-family:"Noto Serif TC";font-style:normal;font-weight:700;font-display:swap;src:url(fonts/noto-serif-tc.700-6.cede92c6.woff2) format("woff2");unicode-range:U+5237,U+523a-523b,U+5269,U+52e4,U+5370,U+537f,U+53c9,U+53e3-53e4,U+53f3,U+5410,U+542b,U+5438,U+5468,U+5473,U+54e5,U+552f,U+5531,U+55c6,U+5668,U+56db,U+570d,U+5766,U+5805-5806,U+5824,U+585e,U+58de,U+58eb,U+58ef,U+5931,U+5947,U+5957,U+5979,U+5999,U+59a8,U+59d3,U+59ff,U+5a01,U+5b8f,U+5be1-5be2,U+5be9,U+5beb,U+5bf8,U+5c0a,U+5c1a,U+5c3a,U+5c64,U+5c6c,U+5cb8,U+5d07,U+5de6,U+5de8,U+5dee,U+5df7,U+5e55,U+5e72,U+5e7e,U+5e95,U+5eab,U+5ee0,U+5ee3,U+5ef6,U+5f04,U+5f15,U+5f1b,U+5f69,U+5f80,U+5fa9,U+5fb5,U+5fcc,U+5feb,U+5ff5,U+602a,U+6050,U+60e0,U+60f9,U+6162,U+61b6,U+61c2,U+61c9,U+6236,U+6240,U+624d,U+6263,U+627e-627f,U+62c9,U+62cd,U+62d6,U+62ff,U+6311,U+6377,U+6392,U+63cd,U+63d2,U+63db,U+63f4,U+642d,U+64c1,U+64ca,U+64d4,U+64fa,U+64fe,U+652f,U+653b,U+6548,U+6578,U+65c1,U+65c5,U+660f,U+6625,U+6627,U+665d,U+6668,U+666e,U+6674,U+6697,U+66b1,U+66b4,U+66d6,U+66fe-66ff,U+672b,U+6795,U+67cf,U+67f3,U+6846,U+6897,U+6982,U+6995,U+69fd,U+6a02,U+6a58,U+6b20-6b21,U+6b77,U+6bb5,U+6bcd,U+6c11,U+6c1b,U+6c38,U+6cc1,U+6cdb,U+6ce1,U+6ce8,U+6d17,U+6d6a,U+6d74,U+6d89,U+6dda,U+6de1,U+6df7,U+6dfa,U+6e1b,U+6e2c,U+6e56,U+6e96,U+6eab,U+6f14,U+6f51,U+6f80,U+6f84,U+6ff1,U+716e,U+722d,U+723d,U+7248,U+7259,U+7260,U+7378,U+7384,U+7403,U+7522,U+7565,U+756b,U+758a,U+7591,U+75c5,U+75e3,U+767e,U+7686,U+76fe,U+7720,U+77db,U+77ed-77ee,U+7802,U+786f,U+788e,U+7919,U+795e,U+7968,U+7a2e,U+7a3f,U+7a97,U+7aa9,U+7af6,U+7b46,U+7b54,U+7bb1,U+7bc4,U+7d14,U+7d19,U+7d20,U+7d39,U+7d42,U+7d9c,U+7de8,U+7e55,U+7e6a,U+7f72,U+7fa4,U+7fa9,U+805a,U+80a2,U+80cc,U+8106,U+81a0,U+81c2,U+81c9,U+81f4,U+822a,U+82e5,U+8349,U+8377,U+83ab,U+8404}
+@font-face{font-family:"Noto Serif TC";font-style:normal;font-weight:700;font-display:swap;src:url(fonts/noto-serif-tc.700-7.d64fe00c.woff2) format("woff2");unicode-range:U+8461,U+85dd,U+85e4,U+8607,U+860a,U+86cb,U+86f9,U+8770,U+87a2,U+885b,U+886b,U+88dc-88dd,U+88f9,U+8932,U+896f,U+8986,U+89f8,U+8a5e,U+8a62,U+8a66,U+8a87,U+8a8c,U+8aa0,U+8ab2,U+8b0a,U+8c8c,U+8ca8,U+8cbb,U+8ce4,U+8d85,U+8d95,U+8da3,U+8dd1,U+8ddd,U+8ddf,U+8eba,U+8f03,U+8f2f,U+8fc5,U+8fce,U+9000,U+9014,U+901b,U+901f-9020,U+9023,U+9031,U+904b,U+9055,U+9059,U+9060,U+9069,U+9075,U+914d,U+9192,U+91ce-91cf,U+92b3,U+95b1,U+966a,U+968a,U+96b1,U+96de,U+96e2,U+96e8,U+9732,U+975e,U+978b,U+982d,U+9846,U+986f,U+98fc,U+98fe,U+9b27,U+9bae,U+9f4a,U+9f8d,U+ff5e}
+/* /FONTS */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #111;
+  color: white;
+  font-family: "Noto Sans TC", sans-serif;
+}
+
+.hero {
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+
+  padding: 40px;
+
+  background:
+    radial-gradient(circle at center, #252525 0%, #111 55%, #080808 100%);
+}
+
+.eyebrow {
+  color: #777;
+  font-size: 12px;
+  letter-spacing: 6px;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: 90px;
+  letter-spacing: 18px;
+  margin: 0;
+}
+
+.subtitle {
+  margin-top: 25px;
+  font-size: 20px;
+  letter-spacing: 7px;
+  color: #ddd;
+}
+
+.intro {
+  margin-top: 35px;
+  max-width: 650px;
+
+  color: #888;
+  font-size: 14px;
+
+  line-height: 2.2;
+  letter-spacing: 2px;
+}
+
+button {
+  margin-top: 35px;
+
+  padding: 14px 30px;
+
+  background: transparent;
+
+  border: 1px solid #666;
+
+  color: white;
+
+  letter-spacing: 3px;
+
+  cursor: pointer;
+}
+
+button:hover {
+  background: white;
+  color: black;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+.enter-button {
+  margin-top: 35px;
+  padding: 14px 30px;
+
+  border: 1px solid #666;
+
+  color: white;
+  text-decoration: none;
+
+  letter-spacing: 3px;
+
+  transition: 0.3s;
+}
+
+.enter-button:hover {
+  background: white;
+  color: black;
+}
+
+
+/* ABOUT */
+
+.about {
+  padding: 150px 8% 120px;
+
+  background: #ecebe6;
+  color: #171717;
+}
+
+.section-label {
+  color: #999;
+
+  font-size: 11px;
+  letter-spacing: 5px;
+}
+
+.about h2 {
+  font-size: 52px;
+
+  margin-top: 10px;
+  margin-bottom: 40px;
+
+  letter-spacing: 8px;
+}
+
+.about-text {
+  max-width: 700px;
+
+  color: #555;
+
+  font-size: 16px;
+
+  line-height: 2.2;
+  letter-spacing: 1px;
+}
+
+.city-info {
+  max-width: 700px;
+
+  margin-top: 60px;
+
+  border-top: 1px solid #aaa;
+}
+
+.city-info div {
+  display: flex;
+
+  justify-content: space-between;
+
+  padding: 18px 0;
+
+  border-bottom: 1px solid #aaa;
+}
+
+.city-info span {
+  color: #999;
+
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+.city-info strong {
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+/* ABOUT / DESKTOP LAYOUT */
+
+.about-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(360px, 0.65fr);
+
+  gap: 9%;
+
+  align-items: start;
+}
+
+.about-main {
+  max-width: 760px;
+}
+
+.about-layout .about-text {
+  max-width: 760px;
+  margin: 0;
+}
+
+.about-layout .city-info {
+  width: 100%;
+  max-width: none;
+
+  margin-top: 20px;
+}
+.city-profile-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-bottom: 18px;
+
+  color: #999;
+  font-size: 9px;
+  letter-spacing: 3px;
+}
+
+.city-profile-head small {
+  color: #aaa;
+  font-size: 8px;
+  letter-spacing: 2px;
+}
+/* =========================================
+   PLACES / CITY DIRECTORY
+========================================= */
+
+.places {
+  padding: 130px 8% 150px;
+  background: #ecebe6;
+  color: #171717;
+}
+
+.places-header {
+  margin-bottom: 55px;
+}
+
+.places h2 {
+  margin: 12px 0 10px;
+
+  font-size: 52px;
+  font-weight: 500;
+  letter-spacing: 8px;
+}
+
+.places-en {
+  margin: 0;
+
+  color: #999;
+  font-size: 9px;
+  letter-spacing: 4px;
+}
+
+
+/* GROUP */
+
+.place-group {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 70px;
+
+  padding: 38px 0;
+
+  border-top: 1px solid #bbb;
+}
+
+.place-group:last-child {
+  border-bottom: 1px solid #bbb;
+}
+
+.place-group-head span {
+  display: block;
+
+  margin-bottom: 14px;
+
+  color: #aaa;
+  font-size: 9px;
+  letter-spacing: 3px;
+}
+
+.place-group-head h3 {
+  margin: 0 0 8px;
+
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 3px;
+}
+
+.place-group-head small {
+  color: #999;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+
+/* PLACE ROW */
+
+.place-item {
+  display: grid;
+  grid-template-columns:
+    minmax(260px, 1.1fr)
+    minmax(280px, 1.4fr)
+    auto;
+
+  gap: 40px;
+  align-items: center;
+
+  min-height: 95px;
+
+  border-top: 1px solid #d1d0cb;
+
+  transition:
+    padding 0.35s ease,
+    background 0.35s ease;
+}
+
+.place-item:first-child {
+  border-top: none;
+}
+
+.place-name strong {
+  display: block;
+
+  margin-bottom: 7px;
+
+  font-size: 18px;
+  font-weight: 500;
+  letter-spacing: 2px;
+}
+
+.place-name small {
+  color: #999;
+  font-size: 8px;
+  letter-spacing: 2px;
+}
+
+.place-item p {
+  margin: 0;
+
+  color: #777;
+  font-size: 12px;
+  line-height: 1.8;
+  letter-spacing: 1px;
+}
+
+.place-tag {
+  justify-self: end;
+
+  color: #999;
+  font-size: 8px;
+  letter-spacing: 2px;
+
+  white-space: nowrap;
+}
+
+
+/* HOVER */
+
+.place-item:hover {
+  padding-left: 18px;
+  padding-right: 18px;
+
+  background: #171717;
+}
+
+.place-item:hover .place-name strong {
+  color: #fff;
+}
+
+.place-item:hover .place-name small,
+.place-item:hover p,
+.place-item:hover .place-tag {
+  color: #aaa;
+}
+/* PEOPLE */
+
+.people {
+  padding: 120px 8%;
+
+  background: #111;
+  color: white;
+}
+
+.people h2 {
+  margin-top: 10px;
+  margin-bottom: 60px;
+
+  font-size: 52px;
+  letter-spacing: 8px;
+}
+
+.character-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, 1fr);
+
+  gap: 24px;
+}
+
+.character-card {
+  background: #191919;
+
+  border: 1px solid #272727;
+
+  overflow: hidden;
+
+  transition:
+    transform 0.3s ease,
+    border 0.3s ease;
+}
+
+.character-card:hover {
+  transform: translateY(-8px);
+
+  border-color: #666;
+}
+
+.character-image {
+  position: relative;
+overflow: hidden;
+  aspect-ratio: 3 / 4;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background:
+    linear-gradient(
+      145deg,
+      #242424,
+      #121212
+    );
+
+  border-bottom: 1px solid #292929;
+}
+
+.character-image span {
+  position: absolute;
+  left: 20px;
+  bottom: 18px;
+  z-index: 2;
+
+  color: rgba(255, 255, 255, 0.55);
+
+  font-size: 11px;
+  font-weight: normal;
+  letter-spacing: 3px;
+}
+.character-info {
+  padding: 26px;
+}
+
+.character-field {
+  margin: 0 0 10px;
+
+  color: #666;
+
+  font-size: 10px;
+
+  letter-spacing: 3px;
+}
+.character-image img {
+  position: absolute;
+  inset: 0;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center top;
+
+  filter: grayscale(100%);
+  transition:
+    filter 0.4s ease,
+    transform 0.6s ease;
+}
+.character-card:hover .character-image img {
+  filter: grayscale(0%);
+  transform: scale(1.025);
+}
+.character-info h3 {
+  margin: 0;
+
+  font-size: 28px;
+  letter-spacing: 4px;
+}
+
+.character-en {
+  margin-top: 6px;
+
+  color: #666;
+
+  font-size: 10px;
+
+  letter-spacing: 3px;
+}
+
+.character-job {
+  min-height: 58px;
+
+  margin-top: 24px;
+
+  color: #aaa;
+
+  font-size: 13px;
+
+  line-height: 1.8;
+}
+
+.character-info a {
+  display: inline-block;
+
+  margin-top: 0px;
+
+  color: #ddd;
+
+  text-decoration: none;
+
+  font-size: 10px;
+
+  letter-spacing: 2px;
+
+  transition: 0.3s;
+}
+
+.character-info a:hover {
+  color: white;
+
+  letter-spacing: 3px;
+}
+
+
+/* 平板 */
+
+@media (max-width: 900px) {
+
+  .character-grid {
+    grid-template-columns:
+      repeat(2, 1fr);
+  }
+
+}
+
+
+/* 手機 */
+
+@media (max-width: 550px) {
+
+  .character-grid {
+    grid-template-columns: 1fr;
+  }
+
+}
+/* =========================
+   NAVIGATION
+========================= */
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 72px;
+
+  padding: 0 5%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background: rgba(10, 10, 10, 0.82);
+  backdrop-filter: blur(16px);
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+
+  z-index: 1000;
+}
+
+
+/* 左邊 LOGO */
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  color: white;
+  text-decoration: none;
+}
+
+.logo span {
+  font-size: 17px;
+  font-weight: bold;
+
+  letter-spacing: 5px;
+}
+
+.logo small {
+  color: #666;
+
+  font-size: 8px;
+  letter-spacing: 3px;
+}
+
+
+/* 中間選單 */
+
+.nav-links {
+  display: flex;
+  gap: 35px;
+}
+
+.nav-links a {
+  position: relative;
+
+  color: #888;
+  text-decoration: none;
+
+  font-size: 9px;
+  letter-spacing: 3px;
+
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: white;
+}
+
+
+/* 選單底下的小線 */
+
+.nav-links a::after {
+  content: "";
+
+  position: absolute;
+
+  left: 0;
+  bottom: -8px;
+
+  width: 0;
+  height: 1px;
+
+  background: white;
+
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+
+/* CITY ONLINE */
+
+.nav-status {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+
+  color: #666;
+
+  font-size: 8px;
+  letter-spacing: 2px;
+}
+
+.status-dot {
+  width: 6px;
+  height: 6px;
+
+  background: #9fb9a5;
+
+  border-radius: 50%;
+
+  box-shadow: 0 0 8px rgba(159, 185, 165, 0.8);
+
+  animation: cityPulse 2.5s infinite;
+}
+
+@keyframes cityPulse {
+
+  0%, 100% {
+    opacity: 0.45;
+  }
+
+  50% {
+    opacity: 1;
+    box-shadow: 0 0 13px rgba(159, 185, 165, 1);
+  }
+
+}
+
+
+/* =========================
+   手機版 NAV
+========================= */
+
+@media (max-width: 750px) {
+
+  .navbar {
+    height: 62px;
+    padding: 0 20px;
+  }
+
+  .logo small {
+    display: none;
+  }
+
+  .nav-links {
+    gap: 15px;
+  }
+
+  .nav-links a {
+    font-size: 7px;
+    letter-spacing: 1px;
+  }
+
+  .nav-status {
+    display: none;
+  }
+
+}
+/* =========================
+   CHARACTER PROFILE
+========================= */
+
+.profile-page {
+  margin: 0;
+  min-height: 100vh;
+
+  background:
+    radial-gradient(circle at 50% 40%, #181818 0%, #0b0b0b 65%);
+
+  color: white;
+}
+
+
+/* =========================
+   PROFILE HERO
+========================= */
+
+.profile-hero {
+  min-height: 100vh;
+
+  padding: 115px 8% 70px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+
+/* PERSON / 001 */
+
+.profile-number {
+  width: 820px;
+  max-width: 100%;
+
+  margin: 0 auto 24px;
+
+  color: #555;
+
+  font-size: 9px;
+  letter-spacing: 5px;
+}
+
+
+/* =========================
+   MAIN LAYOUT
+========================= */
+
+.profile-layout {
+  width: 820px;
+  max-width: 100%;
+
+  margin: 0 auto;
+
+  display: grid;
+
+  grid-template-columns: 300px 1fr;
+
+  gap: 75px;
+
+  align-items: center;
+}
+
+
+/* =========================
+   PHOTO
+========================= */
+
+.profile-photo {
+  position: relative;
+
+  width: 300px;
+  max-width: 100%;
+
+  margin: 0;
+}
+
+
+/* 左上角檔案線 */
+
+.profile-photo::before {
+  content: "";
+
+  position: absolute;
+
+  top: -14px;
+  left: -14px;
+
+  width: 38px;
+  height: 38px;
+
+  border-top: 1px solid #444;
+  border-left: 1px solid #444;
+
+  pointer-events: none;
+
+  z-index: 2;
+}
+
+
+/* 右下角檔案線 */
+
+.profile-photo::after {
+  content: "";
+
+  position: absolute;
+
+  right: -14px;
+  bottom: -14px;
+
+  width: 38px;
+  height: 38px;
+
+  border-right: 1px solid #444;
+  border-bottom: 1px solid #444;
+
+  pointer-events: none;
+
+  z-index: 2;
+}
+
+
+.profile-photo-img {
+  width: 100%;
+  height: 400px;
+
+  display: block;
+
+  object-fit: cover;
+  object-position: center;
+
+  filter:
+    grayscale(100%)
+    contrast(0.94)
+    brightness(0.82);
+
+  transition:
+    filter 0.5s ease,
+    transform 0.5s ease;
+}
+
+
+.profile-photo:hover .profile-photo-img {
+  filter:
+    grayscale(15%)
+    contrast(0.96)
+    brightness(0.9);
+
+  transform: scale(1.01);
+}
+
+
+/* 圖片下面的小字 */
+
+.photo-caption {
+  margin-top: 12px;
+
+  display: flex;
+  justify-content: space-between;
+
+  color: #555;
+
+  font-size: 7px;
+  letter-spacing: 2px;
+}
+
+
+/* =========================
+   PROFILE INFORMATION
+========================= */
+
+.profile-content {
+  width: 100%;
+  max-width: 430px;
+}
+
+
+/* CRIMINOLOGY */
+
+.profile-field {
+  margin: 0 0 20px;
+
+  color: #666;
+
+  font-size: 9px;
+  letter-spacing: 5px;
+}
+
+
+/* 徐汀云 */
+
+.profile-name {
+  margin: 0;
+
+  font-size: 58px;
+  line-height: 1.1;
+
+  letter-spacing: 12px;
+
+  white-space: nowrap;
+}
+
+
+/* XU TINGYUN */
+
+.profile-name-en {
+  margin: 12px 0 0;
+
+  color: #555;
+
+  font-size: 9px;
+  letter-spacing: 5px;
+}
+
+
+/* 職業 */
+
+.profile-job {
+  margin: 35px 0 0;
+
+  color: #bbb;
+
+  font-size: 15px;
+
+  line-height: 2;
+
+  letter-spacing: 3px;
+}
+
+
+/* =========================
+   暫時隱藏詳細資料
+========================= */
+
+.profile-basic,
+.profile-quote {
+  display: block;
+  margin-top: 42px;
+  padding-left: 18px;
+  border-left: 1px solid #333;
+
+  color: #777;
+  font-size: 12px;
+  line-height: 2;
+  letter-spacing: 2px;
+  font-weight: 300;
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 850px) {
+
+  .profile-hero {
+    padding: 110px 8% 70px;
+  }
+
+  .profile-number {
+    width: 680px;
+  }
+
+  .profile-layout {
+    width: 680px;
+
+    grid-template-columns: 260px 1fr;
+
+    gap: 50px;
+  }
+
+  .profile-photo {
+    width: 260px;
+  }
+
+  .profile-photo-img {
+    height: 350px;
+  }
+
+  .profile-name {
+    font-size: 48px;
+    letter-spacing: 9px;
+  }
+
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 650px) {
+
+  .profile-hero {
+    padding: 100px 8% 60px;
+
+    justify-content: flex-start;
+  }
+
+  .profile-number {
+    width: 100%;
+
+    margin-bottom: 25px;
+  }
+
+  .profile-layout {
+    width: 100%;
+
+    grid-template-columns: 1fr;
+
+    gap: 45px;
+  }
+
+  .profile-photo {
+    width: 100%;
+    max-width: 320px;
+
+    margin: 0 auto;
+  }
+
+  .profile-photo-img {
+    height: auto;
+    aspect-ratio: 3 / 4;
+  }
+
+  .profile-content {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .profile-name {
+    font-size: 46px;
+
+    letter-spacing: 8px;
+
+    white-space: normal;
+  }
+
+  .profile-job {
+    font-size: 14px;
+  }
+
+}
+/* =========================
+   PROFILE TABS
+========================= */
+
+.profile-tabs-section {
+  min-height: 520px;
+
+  padding: 0 8% 100px;
+
+  background: #0b0b0b;
+}
+
+
+/* 上方選單 */
+
+.profile-tabs {
+  width: 820px;
+  max-width: 100%;
+
+  margin: 0 auto;
+
+  display: flex;
+
+  border-top: 1px solid #292929;
+  border-bottom: 1px solid #292929;
+}
+
+
+.profile-tab {
+  flex: 1;
+
+  margin: 0;
+  padding: 20px 10px;
+
+  background: transparent;
+  border: 0;
+
+  color: #555;
+
+  font-family: inherit;
+
+  font-size: 8px;
+  letter-spacing: 2px;
+
+  cursor: pointer;
+
+  transition:
+    color 0.3s ease,
+    background 0.3s ease;
+}
+
+
+.profile-tab:hover {
+  color: #bbb;
+}
+
+
+.profile-tab.active {
+  color: white;
+
+  background: rgba(255,255,255,0.035);
+}
+
+
+/* =========================
+   TAB CONTENT
+========================= */
+
+.tab-container {
+  width: 820px;
+  max-width: 100%;
+
+  margin: 0 auto;
+}
+
+
+.tab-panel {
+  display: none;
+
+  padding: 65px 0;
+
+  animation: tabFade 0.4s ease;
+}
+
+
+.tab-panel.active {
+  display: block;
+}
+
+
+.tab-number {
+  margin: 0 0 18px;
+
+  color: #555;
+
+  font-size: 9px;
+  letter-spacing: 5px;
+}
+
+
+.tab-panel h2 {
+  margin: 0 0 30px;
+
+  font-size: 38px;
+  font-weight: normal;
+
+  letter-spacing: 7px;
+}
+
+
+.tab-panel > p:not(.tab-number) {
+  max-width: 600px;
+
+  color: #888;
+
+  font-size: 14px;
+
+  line-height: 2.2;
+  letter-spacing: 2px;
+}
+
+
+/* 切換時淡入 */
+
+@keyframes tabFade {
+
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+}
+
+
+/* =========================
+   PROFILE TABS MOBILE
+========================= */
+
+@media (max-width: 650px) {
+
+  .profile-tabs-section {
+    padding:
+      0 8%
+      70px;
+  }
+
+  .profile-tabs {
+    overflow-x: auto;
+
+    justify-content: flex-start;
+  }
+
+  .profile-tab {
+    flex: 0 0 auto;
+
+    padding: 18px 16px;
+
+    white-space: nowrap;
+  }
+
+  .tab-panel {
+    padding: 50px 0;
+  }
+
+  .tab-panel h2 {
+    font-size: 30px;
+
+    letter-spacing: 5px;
+  }
+
+}
+/* =========================
+   PROFILE / INFORMATION
+========================= */
+
+.profile-intro-grid {
+  margin-top: 45px;
+
+  display: grid;
+  grid-template-columns: 1.25fr 0.75fr;
+
+  gap: 80px;
+}
+
+
+/* =========================
+   DESCRIPTION
+========================= */
+
+.profile-description {
+  max-width: 470px;
+}
+
+.profile-description-en,
+.profile-data-title {
+  margin: 0 0 25px;
+
+  color: #555;
+
+  font-size: 8px;
+  letter-spacing: 4px;
+}
+
+.profile-description > p:not(.profile-description-en) {
+  margin: 0 0 22px;
+
+  color: #999;
+
+  font-size: 13px;
+
+  line-height: 2.15;
+  letter-spacing: 1.5px;
+}
+
+
+/* =========================
+   BASIC DATA
+========================= */
+
+.profile-data {
+  border-top: 1px solid #292929;
+}
+
+.profile-data-title {
+  padding-top: 18px;
+}
+
+.data-row {
+  padding: 14px 0;
+
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+
+  border-bottom: 1px solid #292929;
+}
+
+.data-row span {
+  color: #555;
+
+  font-size: 8px;
+  letter-spacing: 3px;
+}
+
+.data-row strong {
+  color: #aaa;
+
+  font-size: 9px;
+  font-weight: normal;
+
+  letter-spacing: 2px;
+
+  text-align: right;
+}
+
+
+/* =========================
+   CHARACTER NOTES
+========================= */
+
+.character-notes {
+  margin-top: 80px;
+
+  border-top: 1px solid #292929;
+}
+
+.note-row {
+  display: grid;
+
+  grid-template-columns: 60px 1fr;
+
+  padding: 17px 0;
+
+  border-bottom: 1px solid #292929;
+}
+
+.note-row > span {
+  color: #444;
+
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.note-row p {
+  margin: 0;
+
+  color: #888;
+
+  font-size: 12px;
+
+  line-height: 1.8;
+  letter-spacing: 1px;
+}
+
+
+/* =========================
+   PROFILE INFO MOBILE
+========================= */
+
+@media (max-width: 650px) {
+
+  .profile-intro-grid {
+    grid-template-columns: 1fr;
+
+    gap: 55px;
+  }
+
+  .character-notes {
+    margin-top: 60px;
+  }
+
+  .note-row {
+    grid-template-columns: 45px 1fr;
+  }
+
+}/* =========================
+   PROFESSIONAL
+========================= */
+
+.professional-grid {
+  margin-top: 45px;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+
+  gap: 70px;
+}
+
+
+/* 每個職業區塊 */
+
+.professional-block {
+  padding-top: 20px;
+
+  border-top: 1px solid #292929;
+}
+
+
+.professional-label,
+.professional-section-title {
+  margin: 0 0 25px;
+
+  color: #555;
+
+  font-size: 8px;
+  letter-spacing: 4px;
+}
+
+
+.professional-block h3 {
+  margin: 0;
+
+  color: #ddd;
+
+  font-size: 22px;
+  font-weight: normal;
+
+  letter-spacing: 4px;
+}
+
+
+.professional-role {
+  margin: 10px 0 0;
+
+  color: #777;
+
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+
+/* 小標籤 */
+
+.professional-tags {
+  margin-top: 28px;
+
+  display: flex;
+  flex-wrap: wrap;
+
+  gap: 8px;
+}
+
+
+.professional-tags span {
+  padding: 7px 10px;
+
+  border: 1px solid #292929;
+
+  color: #666;
+
+  font-size: 7px;
+  letter-spacing: 2px;
+}
+
+
+.professional-text {
+  margin: 25px 0 0;
+
+  color: #888;
+
+  font-size: 12px;
+
+  line-height: 2;
+  letter-spacing: 1px;
+}
+
+
+/* =========================
+   SELECTED RECORDS
+========================= */
+
+.professional-records {
+  margin-top: 80px;
+
+  border-top: 1px solid #292929;
+}
+
+
+.professional-section-title {
+  padding-top: 18px;
+}
+
+
+.professional-record {
+  padding: 20px 0;
+
+  display: grid;
+
+  grid-template-columns: 65px 1fr;
+
+  border-bottom: 1px solid #292929;
+}
+
+
+.record-number {
+  color: #444;
+
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+
+.professional-record strong {
+  color: #aaa;
+
+  font-size: 9px;
+  font-weight: normal;
+
+  letter-spacing: 3px;
+}
+
+
+.professional-record p {
+  margin: 8px 0 0;
+
+  max-width: 600px;
+
+  color: #777;
+
+  font-size: 11px;
+
+  line-height: 1.9;
+  letter-spacing: 1px;
+}
+
+
+/* =========================
+   ACCESS LEVEL
+========================= */
+
+.access-panel {
+  margin-top: 70px;
+
+  border: 1px solid #292929;
+}
+
+
+.access-heading {
+  padding: 18px 20px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  border-bottom: 1px solid #292929;
+}
+
+
+.access-heading p {
+  margin: 0;
+
+  color: #888;
+
+  font-size: 9px;
+  letter-spacing: 4px;
+}
+
+
+.access-heading span {
+  color: #444;
+
+  font-size: 7px;
+  letter-spacing: 2px;
+}
+
+
+.access-row {
+  padding: 15px 20px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  border-bottom: 1px solid #222;
+}
+
+
+.access-row:last-child {
+  border-bottom: 0;
+}
+
+
+.access-row > span {
+  color: #555;
+
+  font-size: 8px;
+  letter-spacing: 2px;
+}
+
+
+.access-row strong {
+  font-size: 8px;
+  font-weight: normal;
+
+  letter-spacing: 2px;
+}
+
+
+.access-available {
+  color: #999;
+}
+
+
+.access-restricted {
+  color: #777;
+}
+
+
+.access-none {
+  color: #555;
+}
+
+
+/* =========================
+   PROFESSIONAL MOBILE
+========================= */
+
+@media (max-width: 650px) {
+
+  .professional-grid {
+    grid-template-columns: 1fr;
+
+    gap: 55px;
+  }
+
+
+  .professional-record {
+    grid-template-columns: 45px 1fr;
+  }
+
+
+  .access-heading {
+    align-items: flex-start;
+
+    gap: 15px;
+  }
+
+
+  .access-heading span {
+    text-align: right;
+  }
+
+
+  .access-row {
+    gap: 20px;
+  }
+
+}
+/* =========================
+   LIFE
+========================= */
+
+.life-subtitle {
+  margin: -18px 0 45px;
+
+  color: #444;
+
+  font-size: 8px;
+  letter-spacing: 4px;
+}
+
+
+/* 四格生活檔案 */
+
+.life-grid {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 18px;
+}
+
+
+.life-card {
+  min-height: 310px;
+
+  padding: 25px;
+
+  border: 1px solid #292929;
+
+  background: rgba(255, 255, 255, 0.012);
+
+  transition:
+    border-color 0.3s ease,
+    transform 0.3s ease,
+    background 0.3s ease;
+}
+
+
+.life-card:hover {
+  border-color: #444;
+
+  background: rgba(255, 255, 255, 0.025);
+
+  transform: translateY(-3px);
+}
+
+
+/* 卡片上方 */
+
+.life-card-head {
+  display: flex;
+  justify-content: space-between;
+
+  margin-bottom: 45px;
+}
+
+
+.life-card-head span,
+.life-card-head p {
+  margin: 0;
+
+  color: #444;
+
+  font-size: 7px;
+  letter-spacing: 3px;
+}
+
+
+/* 卡片標題 */
+
+.life-card h3 {
+  margin: 0;
+
+  color: #ddd;
+
+  font-size: 22px;
+  font-weight: normal;
+
+  letter-spacing: 4px;
+}
+
+
+.life-card-en {
+  margin: 8px 0 30px;
+
+  color: #555;
+
+  font-size: 8px;
+  letter-spacing: 3px;
+}
+
+
+.life-card-text {
+  margin: 25px 0;
+
+  color: #777;
+
+  font-size: 11px;
+
+  line-height: 2;
+  letter-spacing: 1px;
+}
+
+
+/* HOME / MOCHI 資料列 */
+
+.life-data {
+  padding: 12px 0;
+
+  display: flex;
+  justify-content: space-between;
+
+  gap: 25px;
+
+  border-bottom: 1px solid #242424;
+}
+
+
+.life-data span {
+  color: #444;
+
+  font-size: 7px;
+  letter-spacing: 2px;
+}
+
+
+.life-data strong {
+  color: #888;
+
+  font-size: 8px;
+  font-weight: normal;
+
+  letter-spacing: 1.5px;
+
+  text-align: right;
+}
+
+
+/* =========================
+   MOCHI
+========================= */
+
+.mochi-display {
+  height: 95px;
+
+  margin-bottom: 25px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  border-top: 1px solid #242424;
+  border-bottom: 1px solid #242424;
+}
+
+
+.mochi-name {
+  color: #bbb;
+
+  font-size: 26px;
+
+  letter-spacing: 8px;
+}
+
+
+.mochi-species {
+  margin-top: 7px;
+
+  color: #444;
+
+  font-size: 7px;
+  letter-spacing: 3px;
+}
+
+
+.mochi-status {
+  display: flex;
+  align-items: center;
+
+  gap: 7px;
+}
+
+
+.mochi-status i {
+  width: 5px;
+  height: 5px;
+
+  display: inline-block;
+
+  border-radius: 50%;
+
+  background: #8b9f8b;
+
+  box-shadow: 0 0 8px rgba(139, 159, 139, 0.45);
+}
+
+
+/* =========================
+   SWEETS
+========================= */
+
+.preference-meter {
+  margin-top: 38px;
+}
+
+
+.preference-label {
+  display: flex;
+  justify-content: space-between;
+}
+
+
+.preference-label span,
+.preference-label strong {
+  color: #555;
+
+  font-size: 7px;
+  font-weight: normal;
+
+  letter-spacing: 2px;
+}
+
+
+.preference-line {
+  height: 1px;
+
+  margin-top: 12px;
+
+  background: #292929;
+}
+
+
+.preference-line span {
+  width: 88%;
+  height: 1px;
+
+  display: block;
+
+  background: #888;
+}
+
+
+/* =========================
+   FAMILY
+========================= */
+
+.family-row {
+  padding: 14px 0;
+
+  display: grid;
+
+  grid-template-columns: 70px 1fr auto;
+
+  align-items: center;
+
+  border-bottom: 1px solid #242424;
+}
+
+
+.family-row span {
+  color: #444;
+
+  font-size: 7px;
+  letter-spacing: 2px;
+}
+
+
+.family-row strong {
+  color: #999;
+
+  font-size: 11px;
+  font-weight: normal;
+
+  letter-spacing: 2px;
+}
+
+
+.family-row small {
+  color: #555;
+
+  font-size: 8px;
+  letter-spacing: 1px;
+}
+
+
+/* =========================
+   LIFE MOBILE
+========================= */
+
+@media (max-width: 650px) {
+
+  .life-grid {
+    grid-template-columns: 1fr;
+  }
+
+
+  .life-card {
+    min-height: auto;
+  }
+
+
+  .family-row {
+    grid-template-columns: 65px 1fr;
+
+    gap: 5px;
+  }
+
+
+  .family-row small {
+    grid-column: 2;
+
+    margin-top: 3px;
+  }
+
+}
+/* =========================
+   RELATIONSHIPS
+========================= */
+
+.relationship-subtitle {
+  margin: -18px 0 50px;
+
+  color: #444;
+
+  font-size: 8px;
+  letter-spacing: 4px;
+}
+
+
+/* =========================
+   CENTER PERSON
+========================= */
+
+.relationship-center {
+  width: 270px;
+
+  margin: 0 auto;
+
+  padding: 25px;
+
+  text-align: center;
+
+  border: 1px solid #333;
+
+  background: rgba(255, 255, 255, 0.018);
+}
+
+
+.relationship-center-code {
+  display: block;
+
+  margin-bottom: 22px;
+
+  color: #444;
+
+  font-size: 7px;
+  letter-spacing: 3px;
+}
+
+
+.relationship-center h3 {
+  margin: 0;
+
+  color: #ddd;
+
+  font-size: 24px;
+  font-weight: normal;
+
+  letter-spacing: 6px;
+}
+
+
+.relationship-center p {
+  margin: 8px 0 22px;
+
+  color: #555;
+
+  font-size: 8px;
+  letter-spacing: 3px;
+}
+
+
+.relationship-center-status {
+  color: #666;
+
+  font-size: 7px;
+  letter-spacing: 2px;
+}
+
+
+/* 中央連接線 */
+
+.relationship-line::after {
+  content: "";
+
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+
+  width: 600px;
+  max-width: 70vw;
+
+  transform: translateX(-50%);
+
+  border-bottom: 1px solid #333;
+}
+
+
+.relationship-line::after {
+  content: "";
+
+  position: absolute;
+
+  left: 50%;
+  bottom: 0;
+
+  width: 70%;
+  max-width: 600px;
+
+  transform: translateX(-50%);
+
+  border-bottom: 1px solid #333;
+}
+
+
+/* =========================
+   RELATIONSHIP CARDS
+========================= */
+
+.relationship-grid {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 14px;
+}
+
+
+.relationship-card {
+  position: relative;
+
+  min-height: 310px;
+
+  padding: 22px;
+
+  display: flex;
+  flex-direction: column;
+
+  border: 1px solid #292929;
+
+  background: rgba(255, 255, 255, 0.012);
+
+  transition:
+    border-color 0.3s ease,
+    background 0.3s ease,
+    transform 0.3s ease;
+}
+
+
+.relationship-card:hover {
+  border-color: #444;
+
+  background: rgba(255, 255, 255, 0.025);
+
+  transform: translateY(-3px);
+}
+
+
+/* 卡片編號 */
+
+.relationship-card-top {
+  margin-bottom: 35px;
+
+  display: flex;
+  justify-content: space-between;
+}
+
+
+.relationship-card-top span {
+  color: #444;
+
+  font-size: 7px;
+  letter-spacing: 2px;
+}
+
+
+/* 人名 */
+
+.relationship-card h3 {
+  margin: 0;
+
+  color: #ddd;
+
+  font-size: 20px;
+  font-weight: normal;
+
+  letter-spacing: 4px;
+}
+
+
+.relationship-name-en {
+  margin: 7px 0 0;
+
+  color: #555;
+
+  font-size: 7px;
+  letter-spacing: 2px;
+}
+
+
+.relationship-job {
+  margin: 20px 0 25px;
+
+  color: #777;
+
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+
+/* 關係 */
+
+.relationship-type {
+  padding: 12px 0;
+
+  display: flex;
+  justify-content: space-between;
+
+  border-top: 1px solid #242424;
+  border-bottom: 1px solid #242424;
+}
+
+
+.relationship-type span {
+  color: #444;
+
+  font-size: 7px;
+  letter-spacing: 2px;
+}
+
+
+.relationship-type strong {
+  color: #888;
+
+  font-size: 7px;
+  font-weight: normal;
+
+  letter-spacing: 2px;
+}
+
+
+/* =========================
+   RELATED PERSON
+========================= */
+
+.related-person,
+.professional-connection {
+  margin-top: 12px;
+
+  padding: 11px 0;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  border-bottom: 1px solid #242424;
+}
+
+
+.related-person > span,
+.professional-connection > span {
+  color: #444;
+
+  font-size: 6px;
+  letter-spacing: 1.5px;
+}
+
+
+.related-person div {
+  display: flex;
+  align-items: center;
+
+  gap: 8px;
+}
+
+
+.related-person strong {
+  color: #888;
+
+  font-size: 9px;
+  font-weight: normal;
+
+  letter-spacing: 1px;
+}
+
+
+.related-person small {
+  color: #555;
+
+  font-size: 6px;
+  letter-spacing: 1px;
+}
+
+
+.professional-connection strong {
+  color: #666;
+
+  font-size: 7px;
+  font-weight: normal;
+
+  letter-spacing: 1.5px;
+}
+
+
+/* =========================
+   VIEW PERSON
+========================= */
+
+.relationship-link {
+  margin-top: auto;
+
+  padding-top: 25px;
+
+  color: #666;
+
+  font-size: 7px;
+  letter-spacing: 2px;
+
+  text-decoration: none;
+
+  transition:
+    color 0.3s ease,
+    letter-spacing 0.3s ease;
+}
+
+
+.relationship-link:hover {
+  color: white;
+
+  letter-spacing: 3px;
+}
+
+
+/* 讓最後兩張比較自然地置中 */
+
+.relationship-card:nth-child(4) {
+  grid-column: 1 / 2;
+
+  transform: translateX(50%);
+}
+
+
+.relationship-card:nth-child(5) {
+  grid-column: 2 / 3;
+
+  transform: translateX(50%);
+}
+
+
+.relationship-card:nth-child(4):hover,
+.relationship-card:nth-child(5):hover {
+  transform: translateX(50%) translateY(-3px);
+}
+
+
+/* =========================
+   RELATIONSHIPS MOBILE
+========================= */
+
+@media (max-width: 650px) {
+
+  .relationship-center {
+    width: auto;
+    max-width: 270px;
+  }
+
+
+  .relationship-line {
+    height: 40px;
+  }
+
+
+  .relationship-grid {
+    grid-template-columns: 1fr;
+  }
+
+
+  .relationship-card {
+    min-height: 280px;
+  }
+
+
+  .relationship-card:nth-child(4),
+  .relationship-card:nth-child(5) {
+    grid-column: auto;
+
+    transform: none;
+  }
+
+
+  .relationship-card:nth-child(4):hover,
+  .relationship-card:nth-child(5):hover {
+    transform: translateY(-3px);
+  }
+
+}
+/* =========================
+   ARCHIVE
+========================= */
+
+.archive-subtitle {
+  margin: -18px 0 45px;
+
+  color: #444;
+
+  font-size: 8px;
+  letter-spacing: 4px;
+}
+
+
+/* ARCHIVE NAV */
+
+.archive-nav {
+  display: flex;
+
+  margin-bottom: 45px;
+
+  border-top: 1px solid #292929;
+  border-bottom: 1px solid #292929;
+}
+
+
+.archive-button {
+  padding: 15px 25px;
+
+  background: transparent;
+  border: 0;
+
+  color: #555;
+
+  font-family: inherit;
+  font-size: 7px;
+
+  letter-spacing: 2px;
+
+  cursor: pointer;
+
+  transition:
+    color 0.3s ease,
+    background 0.3s ease;
+}
+
+
+.archive-button:hover {
+  color: #aaa;
+}
+
+
+.archive-button.active {
+  color: white;
+
+  background: rgba(255, 255, 255, 0.035);
+}
+
+
+/* PANEL */
+
+.archive-panel {
+  display: none;
+
+  animation: archiveFade 0.35s ease;
+}
+
+
+.archive-panel.active {
+  display: block;
+}
+
+
+@keyframes archiveFade {
+
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+}
+
+
+/* HEADER */
+
+.archive-heading {
+  margin-bottom: 20px;
+
+  display: flex;
+  justify-content: space-between;
+
+  color: #444;
+
+  font-size: 7px;
+  letter-spacing: 2px;
+}
+
+
+/* =========================
+   PHOTOGRAPHS
+========================= */
+
+.photo-archive-grid {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 14px;
+}
+
+
+.archive-photo {
+  border: 1px solid #292929;
+
+  background: rgba(255, 255, 255, 0.01);
+
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease;
+}
+
+
+.archive-photo:hover {
+  transform: translateY(-3px);
+
+  border-color: #444;
+}
+
+
+.archive-photo-placeholder {
+  height: 230px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background:
+    linear-gradient(
+      135deg,
+      #141414,
+      #090909
+    );
+
+  color: #292929;
+
+  font-size: 36px;
+  letter-spacing: 4px;
+}
+
+
+.archive-photo-info {
+  padding: 15px;
+
+  display: flex;
+  justify-content: space-between;
+}
+
+
+.archive-photo-info strong {
+  color: #888;
+
+  font-size: 8px;
+  font-weight: normal;
+
+  letter-spacing: 2px;
+}
+
+
+.archive-photo-info span {
+  color: #444;
+
+  font-size: 7px;
+  letter-spacing: 1px;
+}
+
+
+/* =========================
+   SOCIAL
+========================= */
+
+.social-record {
+  margin-bottom: 14px;
+
+  padding: 25px;
+
+  border: 1px solid #292929;
+
+  background: rgba(255, 255, 255, 0.012);
+}
+
+
+.social-record-head {
+  display: flex;
+  justify-content: space-between;
+
+  color: #444;
+
+  font-size: 7px;
+  letter-spacing: 2px;
+}
+
+
+.social-record > p {
+  max-width: 560px;
+
+  margin: 35px 0;
+
+  color: #aaa;
+
+  font-size: 13px;
+
+  line-height: 2;
+  letter-spacing: 1px;
+}
+
+
+.social-record-footer {
+  padding-top: 15px;
+
+  border-top: 1px solid #242424;
+
+  color: #555;
+
+  font-size: 7px;
+  letter-spacing: 2px;
+}
+
+
+/* =========================
+   RECORD LOG
+========================= */
+
+.record-log {
+  padding: 20px 0;
+
+  display: grid;
+
+  grid-template-columns: 150px 1fr auto;
+
+  gap: 30px;
+
+  align-items: center;
+
+  border-bottom: 1px solid #292929;
+}
+
+
+.record-date {
+  color: #444;
+
+  font-size: 7px;
+  letter-spacing: 1px;
+}
+
+
+.record-log strong {
+  color: #888;
+
+  font-size: 8px;
+  font-weight: normal;
+
+  letter-spacing: 2px;
+}
+
+
+.record-log p {
+  margin: 6px 0 0;
+
+  color: #666;
+
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+
+.record-status {
+  color: #555;
+
+  font-size: 7px;
+  letter-spacing: 2px;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+
+  .archive-nav {
+    overflow-x: auto;
+  }
+
+
+  .archive-button {
+    flex: 0 0 auto;
+  }
+
+
+  .photo-archive-grid {
+    grid-template-columns: 1fr;
+  }
+
+
+  .record-log {
+    grid-template-columns: 1fr;
+
+    gap: 8px;
+  }
+
+
+  .record-status {
+    margin-top: 5px;
+  }
+
+}
+/* =========================
+   ARCHIVE REAL PHOTOS
+========================= */
+
+.archive-photo-img {
+  width: 100%;
+  height: 230px;
+
+  display: block;
+
+  object-fit: cover;
+  object-position: center;
+
+  filter:
+    grayscale(100%)
+    brightness(0.82)
+    contrast(0.95);
+
+  transition:
+    filter 0.4s ease,
+    transform 0.4s ease;
+}
+
+
+.archive-photo {
+  overflow: hidden;
+}
+
+
+.archive-photo:hover .archive-photo-img {
+  filter:
+    grayscale(20%)
+    brightness(0.9)
+    contrast(0.98);
+
+  transform: scale(1.025);
+}
+.archive-photo:nth-child(1) .archive-photo-img {
+  object-position: center 35%;
+}
+
+.archive-photo:nth-child(2) .archive-photo-img {
+  object-position: center 10%;
+}
+.archive-photo:nth-child(3) .archive-photo-img {
+  object-position: center 15%;
+}
+/* =========================
+   ARCHIVE IMAGE VIEWER
+========================= */
+
+.archive-clickable {
+  cursor: zoom-in;
+}
+
+
+/* 整個黑色背景 */
+
+.archive-viewer {
+  position: fixed;
+  inset: 0;
+
+  z-index: 9999;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 50px;
+
+  background: rgba(0, 0, 0, 0.94);
+
+  opacity: 0;
+  visibility: hidden;
+
+  transition:
+    opacity 0.35s ease,
+    visibility 0.35s ease;
+}
+
+
+/* 打開狀態 */
+
+.archive-viewer.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+
+/* 中間視窗 */
+
+.archive-viewer-window {
+  width: 900px;
+  max-width: 90vw;
+
+  transform: translateY(12px);
+
+  transition: transform 0.4s ease;
+}
+
+
+.archive-viewer.active .archive-viewer-window {
+  transform: translateY(0);
+}
+
+
+/* 上方資訊 */
+
+.archive-viewer-header {
+  padding-bottom: 14px;
+
+  display: flex;
+  justify-content: space-between;
+
+  color: #555;
+
+  font-size: 7px;
+  letter-spacing: 3px;
+}
+
+
+/* 大圖區 */
+
+.archive-viewer-image-wrap {
+  width: 100%;
+
+  border: 1px solid #292929;
+
+  background: #080808;
+}
+
+
+.archive-viewer-image {
+  width: 100%;
+  max-height: 70vh;
+
+  display: block;
+
+  object-fit: contain;
+
+  filter: none;
+}
+
+/* 下方資料 */
+
+.archive-viewer-info {
+  padding: 20px 0;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+
+  border-bottom: 1px solid #292929;
+}
+
+
+.archive-viewer-info h3 {
+  margin: 0;
+
+  color: #ddd;
+
+  font-size: 16px;
+  font-weight: normal;
+
+  letter-spacing: 5px;
+}
+
+
+.archive-viewer-info p {
+  margin: 8px 0 0;
+
+  color: #444;
+
+  font-size: 7px;
+  letter-spacing: 2px;
+}
+
+
+.archive-viewer-status {
+  color: #555;
+
+  font-size: 7px;
+  letter-spacing: 2px;
+}
+
+
+/* 關閉按鈕 */
+
+.archive-viewer-close {
+  position: absolute;
+
+  top: 30px;
+  right: 40px;
+
+  padding: 10px;
+
+  border: 0;
+
+  background: transparent;
+
+  color: #666;
+
+  font-family: inherit;
+  font-size: 28px;
+  font-weight: 200;
+
+  cursor: pointer;
+
+  transition:
+    color 0.3s ease,
+    transform 0.3s ease;
+}
+
+
+.archive-viewer-close:hover {
+  color: white;
+
+  transform: rotate(90deg);
+}
+
+
+/* 手機 */
+
+@media (max-width: 650px) {
+
+  .archive-viewer {
+    padding: 25px;
+  }
+
+
+  .archive-viewer-window {
+    max-width: 100%;
+  }
+
+
+  .archive-viewer-close {
+    top: 15px;
+    right: 15px;
+  }
+
+
+  .archive-viewer-header {
+    gap: 20px;
+
+    font-size: 6px;
+  }
+
+
+  .archive-viewer-image {
+    max-height: 65vh;
+  }
+
+}
+/* =========================
+   YOU WEICHI / ARCHIVE CROP
+========================= */
+
+.you-weichi-page .archive-photo:nth-child(1) .archive-photo-img {
+  object-position: center 18%;
+}
+
+.you-weichi-page .archive-photo:nth-child(2) .archive-photo-img {
+  object-position: center 22%;
+}
+
+.you-weichi-page .archive-photo:nth-child(3) .archive-photo-img {
+  object-position: center 20%;
+}
+
+.you-weichi-page .archive-photo:nth-child(4) .archive-photo-img {
+  object-position: center 20%;
+}
+/* =========================
+   HOME STATEMENT
+========================= */
+
+.home-statement {
+  margin-top: 55px;
+  padding: 35px 0 10px;
+  border-top: 1px solid #292929;
+}
+
+.home-statement > span {
+  color: #555;
+  font-size: 8px;
+  letter-spacing: 4px;
+}
+
+.home-statement blockquote {
+  margin: 25px 0 0;
+  max-width: 620px;
+  color: #aaa;
+  font-size: 20px;
+  line-height: 2;
+  letter-spacing: 3px;
+  font-weight: normal;
+}
+
+@media (max-width: 650px) {
+  .home-statement blockquote {
+    font-size: 17px;
+    letter-spacing: 2px;
+  }
+}
+/* =========================
+   FEATURED PARTNER
+========================= */
+
+.partner-feature {
+  margin: 0 auto 65px;
+  padding: 32px;
+  border: 1px solid #292929;
+  background: rgba(255,255,255,0.018);
+}
+
+.partner-feature-head {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #292929;
+  color: #555;
+  font-size: 8px;
+  letter-spacing: 3px;
+}
+
+.partner-feature-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  padding: 32px 0;
+}
+
+.partner-label {
+  margin: 0 0 12px;
+  color: #666;
+  font-size: 8px;
+  letter-spacing: 4px;
+}
+
+.partner-feature-content h3 {
+  margin: 0;
+  font-size: 32px;
+  font-weight: normal;
+  letter-spacing: 6px;
+}
+
+.partner-feature-data > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 10px 0;
+  border-bottom: 1px solid #222;
+}
+
+.partner-feature-data span {
+  color: #555;
+  font-size: 8px;
+  letter-spacing: 2px;
+}
+
+.partner-feature-data strong {
+  color: #aaa;
+  font-size: 9px;
+  letter-spacing: 1px;
+  font-weight: normal;
+}
+
+.nickname-record {
+  padding: 25px 0;
+  border-top: 1px solid #292929;
+  border-bottom: 1px solid #292929;
+}
+
+.nickname-record > span {
+  color: #555;
+  font-size: 8px;
+  letter-spacing: 3px;
+}
+
+.nickname-record > div {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  margin-top: 18px;
+}
+
+.nickname-record p {
+  margin: 0;
+  color: #777;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.nickname-record strong {
+  display: block;
+  margin-top: 7px;
+  color: #ddd;
+  font-size: 17px;
+  font-weight: normal;
+}
+
+.nickname-record > div > span {
+  color: #444;
+}
+
+.partner-description {
+  max-width: 650px;
+  margin: 28px 0 0;
+  color: #888;
+  font-size: 13px;
+  line-height: 2.1;
+  letter-spacing: 1.5px;
+}
+
+@media (max-width: 650px) {
+  .partner-feature {
+    padding: 24px 20px;
+  }
+
+  .partner-feature-content {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .nickname-record > div {
+    align-items: flex-start;
+  }
+}
+/* 游未遲主視覺位置修正 */
+.you-weichi-page .profile-photo-img {
+  object-position: center 15%;
+}
+/* =========================
+   LIN YANHUI / ARCHIVE PHOTO CROP
+========================= */
+
+/* 01 FIELDWORK */
+.lin-yanhui-page .archive-photo:nth-child(1) .archive-photo-img {
+  object-position: center 20%;
+}
+
+/* 02 LIN RUN */
+.lin-yanhui-page .archive-photo:nth-child(2) .archive-photo-img {
+  object-position: center 25%;
+}
+
+/* 03 DINNER */
+.lin-yanhui-page .archive-photo:nth-child(3) .archive-photo-img {
+  object-position: center 30%;
+}
+
+/* 04 ALONE */
+.lin-yanhui-page .archive-photo:nth-child(4) .archive-photo-img {
+  object-position: center 20%;
+}
+/* =========================================
+   QICHUAN HOMEPAGE / MOBILE
+========================================= */
+
+@media screen and (max-width: 768px) {
+
+  /* 防止橫向爆版 */
+  html,
+  body {
+    width: 100%;
+    overflow-x: hidden;
+  }
+
+
+  /* ---------- NAVBAR ---------- */
+
+  body .navbar {
+    height: 62px;
+    padding: 0 22px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  body .navbar .logo span {
+    font-size: 15px;
+    letter-spacing: 4px;
+  }
+
+  body .navbar .logo small {
+    display: none;
+  }
+
+  body .navbar .nav-links {
+    display: none;
+  }
+
+  body .navbar .nav-status {
+    display: flex;
+
+    font-size: 8px;
+    letter-spacing: 1.5px;
+
+    white-space: nowrap;
+  }
+
+
+  /* ---------- HERO ---------- */
+
+  body .hero {
+    width: 100%;
+
+    /*
+      Safari 手機版稍微延伸封面，
+      避免底部提前露出下一區。
+    */
+    min-height: 100vh;
+
+    padding: 80px 24px 60px;
+
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+  }
+
+  body .hero .eyebrow {
+    font-size: 9px;
+    letter-spacing: 4px;
+
+    white-space: nowrap;
+  }
+
+  body .hero h1 {
+    width: auto;
+    max-width: none;
+
+    margin: 28px 0 26px;
+
+    font-size: 64px;
+    line-height: 1;
+    letter-spacing: 2px;
+
+    white-space: nowrap;
+    word-break: keep-all;
+  }
+
+  body .hero .subtitle {
+    font-size: 15px;
+    line-height: 1.8;
+    letter-spacing: 4px;
+
+    white-space: nowrap;
+  }
+
+  body .hero .intro {
+    width: 100%;
+    max-width: 330px;
+
+    margin: 32px auto 0;
+
+    font-size: 12px;
+    line-height: 2.1;
+    letter-spacing: 1px;
+  }
+
+  body .hero .enter-button {
+    margin-top: 34px;
+    padding: 14px 28px;
+  }
+
+
+  /* ---------- ABOUT ---------- */
+
+  body .about {
+    width: 100%;
+    min-height: 100vh;
+
+    padding: 90px 24px 75px;
+
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  body #about {
+    scroll-margin-top: 62px;
+  }
+
+  body .about .section-label {
+    font-size: 9px;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+  }
+
+  body .about h2 {
+    margin: 0 0 32px;
+
+    font-size: 34px;
+    line-height: 1.25;
+    letter-spacing: 5px;
+  }
+
+  body .about-text {
+    width: 100%;
+    max-width: none;
+
+    font-size: 14px;
+    line-height: 2.05;
+    letter-spacing: 0.8px;
+  }
+
+  body .city-info {
+    margin-top: 45px;
+  }
+
+  body .city-info div {
+    padding: 20px 0;
+  }
+
+  body .city-info span {
+    font-size: 9px;
+    letter-spacing: 3px;
+  }
+
+  body .city-info strong {
+    font-size: 11px;
+    letter-spacing: 2px;
+  }
+
+
+  /* ---------- PEOPLE ---------- */
+
+  body .people {
+    width: 100%;
+    min-height: 100vh;
+
+    padding: 90px 24px;
+
+    box-sizing: border-box;
+  }
+
+  body #people {
+    scroll-margin-top: 62px;
+  }
+
+  body .people h2 {
+    margin: 10px 0 40px;
+
+    font-size: 34px;
+    line-height: 1.2;
+    letter-spacing: 5px;
+  }
+
+  body .character-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  body .character-card {
+    min-height: auto;
+  }
+
+  body .character-info {
+    padding: 24px 20px 26px;
+  }
+
+  body .character-info h3 {
+    font-size: 26px;
+  }
+
+  body .character-job {
+    min-height: auto;
+    margin-bottom: 28px;
+  }
+
+}
+
+
+/* Safari 頁面底色 */
+html {
+  background: #0a0a0a;
+}
+/* =========================================
+   HOW TO PLAY
+========================================= */
+
+.play {
+  padding: 130px 8% 150px;
+
+  background: #101010;
+  color: #f1f1ee;
+}
+
+
+/* HEADER */
+
+.play-header {
+  max-width: 760px;
+  margin-bottom: 90px;
+}
+
+.play .section-label {
+  color: #777;
+}
+
+.play h2 {
+  margin: 12px 0 10px;
+
+  font-size: 52px;
+  font-weight: 500;
+  letter-spacing: 8px;
+}
+
+.play-en {
+  margin: 0 0 42px;
+
+  color: #666;
+  font-size: 9px;
+  letter-spacing: 4px;
+}
+
+.play-intro {
+  margin: 0;
+
+  color: #aaa;
+  font-size: 14px;
+  line-height: 2.1;
+  letter-spacing: 1px;
+}
+
+
+/* PLAY LIST */
+
+.play-list {
+  border-top: 1px solid #333;
+}
+
+.play-item {
+  display: grid;
+  grid-template-columns: 80px minmax(240px, 0.75fr) minmax(0, 1.4fr);
+  gap: 50px;
+
+  padding: 48px 0;
+
+  border-bottom: 1px solid #292929;
+
+  transition:
+    padding 0.35s ease,
+    background 0.35s ease;
+}
+
+.play-number {
+  color: #555;
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+.play-title span {
+  display: block;
+
+  margin-bottom: 12px;
+
+  color: #666;
+  font-size: 8px;
+  letter-spacing: 3px;
+}
+
+.play-title h3 {
+  margin: 0;
+
+  font-size: 20px;
+  font-weight: 400;
+  letter-spacing: 2px;
+}
+
+.play-content {
+  max-width: 680px;
+}
+
+.play-content p {
+  margin: 0;
+
+  color: #aaa;
+  font-size: 12px;
+  line-height: 2;
+  letter-spacing: 0.8px;
+}
+
+
+/* COMMANDS */
+
+.play-command {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+
+  margin-top: 22px;
+}
+
+.play-command code {
+  padding: 8px 12px;
+
+  border: 1px solid #333;
+  background: #171717;
+
+  color: #ccc;
+
+  font-family: inherit;
+  font-size: 10px;
+  letter-spacing: 1px;
+
+  transition:
+    background 0.25s ease,
+    border-color 0.25s ease,
+    color 0.25s ease;
+}
+
+.play-note {
+  margin-top: 22px !important;
+
+  color: #777 !important;
+  font-size: 11px !important;
+}
+
+.play-tags {
+  margin-top: 22px;
+
+  color: #666;
+  font-size: 8px;
+  letter-spacing: 2px;
+}
+
+
+/* HOVER */
+
+.play-item:hover {
+  padding-left: 20px;
+  padding-right: 20px;
+
+  background: #161616;
+}
+
+.play-item:hover .play-number,
+.play-item:hover .play-title span {
+  color: #888;
+}
+
+.play-item:hover .play-command code {
+  border-color: #555;
+  color: #eee;
+}
+
+
+/* ENDING */
+
+.play-ending {
+  max-width: 760px;
+
+  margin: 120px auto 20px;
+
+  text-align: center;
+}
+
+.play-ending-en {
+  margin-bottom: 25px;
+
+  color: #555;
+  font-size: 8px;
+  letter-spacing: 4px;
+}
+
+.play-ending h3 {
+  margin: 0 0 30px;
+
+  font-size: 28px;
+  font-weight: 400;
+  letter-spacing: 5px;
+}
+
+.play-ending > p:not(.play-ending-en) {
+  margin: 0 0 35px;
+
+  color: #888;
+  font-size: 12px;
+  line-height: 2.2;
+  letter-spacing: 1px;
+}
+
+.play-ending strong {
+  color: #ddd;
+
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 2.1;
+  letter-spacing: 2px;
+}
+/* =========================================
+   CITY PAGE / MOBILE
+========================================= */
+
+@media screen and (max-width: 768px) {
+
+  /* ---------- ABOUT ---------- */
+
+  body .about {
+    min-height: auto !important;
+    padding: 105px 24px 85px !important;
+    display: block !important;
+  }
+
+  body .about h2 {
+    margin: 10px 0 38px;
+    font-size: 34px;
+    letter-spacing: 5px;
+  }
+
+  body .about-layout {
+    display: block;
+  }
+
+  body .about-main {
+    max-width: none;
+  }
+
+  body .about-layout .about-text {
+    max-width: none;
+    font-size: 13px;
+    line-height: 2;
+  }
+
+  body .about-side {
+    margin-top: 55px;
+  }
+
+  body .city-profile-head {
+    margin-bottom: 15px;
+  }
+
+  body .about-layout .city-info {
+    width: 100%;
+  }
+
+
+  /* ---------- PEOPLE ---------- */
+
+  body .people {
+    min-height: auto !important;
+    padding: 90px 24px !important;
+  }
+
+  body .people h2 {
+    font-size: 34px;
+    letter-spacing: 5px;
+  }
+
+  body .character-grid {
+    grid-template-columns: 1fr !important;
+    gap: 22px !important;
+  }
+
+  body .character-image {
+    aspect-ratio: 4 / 5;
+  }
+
+
+  /* ---------- PLACES ---------- */
+
+  body .places {
+    padding: 90px 24px 100px;
+  }
+
+  body .places-header {
+    margin-bottom: 45px;
+  }
+
+  body .places h2 {
+    font-size: 34px;
+    letter-spacing: 5px;
+  }
+
+  body .place-group {
+    display: block;
+    padding: 35px 0;
+  }
+
+  body .place-group-head {
+    margin-bottom: 30px;
+  }
+
+  body .place-item {
+    display: block;
+    min-height: auto;
+    padding: 24px 0;
+  }
+
+  body .place-item:hover {
+    padding: 24px 14px;
+  }
+
+  body .place-name strong {
+    font-size: 16px;
+  }
+
+  body .place-item p {
+    margin-top: 12px;
+    font-size: 11px;
+    line-height: 1.8;
+  }
+
+  body .place-tag {
+    display: block;
+    margin-top: 14px;
+  }
+
+
+  /* ---------- PLAY ---------- */
+
+  body .play {
+    padding: 90px 24px 110px;
+  }
+
+  body .play-header {
+    margin-bottom: 65px;
+  }
+
+  body .play h2 {
+    font-size: 34px;
+    letter-spacing: 5px;
+  }
+
+  body .play-en {
+    margin-bottom: 35px;
+  }
+
+  body .play-intro {
+    font-size: 12px;
+    line-height: 2;
+  }
+
+  body .play-item {
+    display: block;
+    padding: 34px 0;
+  }
+
+  body .play-item:hover {
+    padding: 34px 12px;
+  }
+
+  body .play-number {
+    margin-bottom: 20px;
+  }
+
+  body .play-title {
+    margin-bottom: 22px;
+  }
+
+  body .play-title h3 {
+    font-size: 19px;
+    line-height: 1.6;
+  }
+
+  body .play-content {
+    max-width: none;
+  }
+
+  body .play-content p {
+    font-size: 11px;
+    line-height: 2;
+  }
+
+  body .play-command {
+    gap: 7px;
+    margin-top: 20px;
+  }
+
+  body .play-command code {
+    padding: 7px 10px;
+    font-size: 9px;
+  }
+
+  body .play-ending {
+    margin: 80px auto 0;
+    text-align: left;
+  }
+
+  body .play-ending-en {
+    line-height: 1.8;
+  }
+
+  body .play-ending h3 {
+    margin-bottom: 25px;
+    font-size: 24px;
+    letter-spacing: 4px;
+  }
+
+  body .play-ending > p:not(.play-ending-en) {
+    font-size: 11px;
+  }
+
+  body .play-ending strong {
+    font-size: 12px;
+  }
+
+
+  /* ---------- ANCHORS ---------- */
+
+  body #about,
+  body #people,
+  body #places,
+  body #play {
+    scroll-margin-top: 62px;
+  }
+
+}
+/* ---------- PEOPLE / HORIZONTAL SCROLL ---------- */
+
+body .character-grid {
+  display: flex !important;
+  gap: 14px !important;
+
+  overflow-x: auto;
+  overflow-y: hidden;
+
+  margin-right: -24px;
+  padding-right: 24px;
+  padding-bottom: 14px;
+
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+}
+
+body .character-card {
+  flex: 0 0 78%;
+  min-width: 0;
+
+  scroll-snap-align: start;
+}
+
+body .character-grid::-webkit-scrollbar {
+  display: none;
+}
+
+body .character-grid {
+  scrollbar-width: none;
+}
+/* =========================================
+   FINAL MOBILE NAVIGATION
+   QICHUAN CITY
+========================================= */
+
+/* 桌機不顯示底部導航 */
+.mobile-nav {
+  display: none;
+}
+
+@media screen and (max-width: 768px) {
+
+  /* ---------- TOP NAV ---------- */
+
+  .navbar {
+    height: 62px !important;
+    padding: 0 20px !important;
+  }
+
+  /* 手機頂部只留下棲川市 + CITY ONLINE */
+  .navbar .nav-links {
+    display: none !important;
+  }
+
+  .navbar .logo {
+    gap: 0;
+  }
+
+  .navbar .logo span {
+    font-size: 15px;
+    letter-spacing: 4px;
+  }
+
+  .navbar .logo small {
+    display: none !important;
+  }
+
+  .navbar .nav-status {
+    display: flex !important;
+    font-size: 7px;
+    letter-spacing: 1.5px;
+  }
+
+  .navbar .status-dot {
+    width: 5px;
+    height: 5px;
+  }
+
+
+  /* ---------- BOTTOM NAV ---------- */
+
+  .mobile-nav {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    z-index: 2000;
+
+    display: grid !important;
+    grid-template-columns: repeat(4, 1fr);
+
+    width: 100%;
+    height: 68px;
+
+    background: rgba(10, 10, 10, 0.94);
+
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .mobile-nav a {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    color: #777;
+    text-decoration: none;
+
+    font-size: 8px;
+    letter-spacing: 1.5px;
+
+    transition:
+      color 0.25s ease,
+      background 0.25s ease;
+  }
+
+  .mobile-nav a span {
+    display: block;
+
+    margin-bottom: 5px;
+
+    color: #444;
+
+    font-size: 7px;
+    letter-spacing: 2px;
+
+    transition: color 0.25s ease;
+  }
+
+  .mobile-nav a:hover {
+    color: #eee;
+    background: rgba(255, 255, 255, 0.035);
+  }
+
+  .mobile-nav a:hover span {
+    color: #777;
+  }
+
+
+  /* ---------- CURRENT PAGE ---------- */
+
+  .mobile-nav a.active {
+    color: #f1f1ee;
+  }
+
+  .mobile-nav a.active span {
+    color: #999;
+  }
+
+  .mobile-nav a.active::before {
+    content: "";
+
+    position: absolute;
+    top: 0;
+    left: 50%;
+
+    width: 24px;
+    height: 1px;
+
+    background: #d8d8d2;
+
+    transform: translateX(-50%);
+  }
+
+
+  /* ---------- SAFE SPACE ---------- */
+
+  body {
+    padding-bottom: 68px;
+  }
+
+}
+/* =========================================
+   DESKTOP NAV / ACTIVE PAGE
+========================================= */
+
+.nav-links a.active {
+  color: #f1f1ee;
+}
+
+.nav-links a.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+
+  width: 100%;
+  height: 1px;
+
+  background: #f1f1ee;
+}
+
+.nav-links a {
+  position: relative;
+}
+/* =========================================
+   PEOPLE / DESKTOP FIX
+========================================= */
+
+@media screen and (min-width: 769px) {
+
+  body .character-grid {
+    display: grid !important;
+    grid-template-columns: repeat(4, 1fr) !important;
+
+    gap: 24px !important;
+
+    overflow: visible !important;
+
+    margin-right: 0 !important;
+    padding-right: 0 !important;
+    padding-bottom: 0 !important;
+  }
+
+  body .character-card {
+    width: auto !important;
+    min-width: 0 !important;
+    flex: none !important;
+  }
+
+  body .character-image {
+    aspect-ratio: 3 / 4;
+  }
+
+}
+
+/* =========================================
+   QICHUAN / TYPOGRAPHY
+========================================= */
+
+/* ---------- GLOBAL ---------- */
+
+/* 全站中文預設 */
+body,
+button,
+input,
+textarea,
+select {
+  font-family: "Noto Serif TC", serif;
+}
+
+
+/* ---------- ENGLISH / SYSTEM TEXT ---------- */
+
+.section-label,
+.eyebrow,
+.subtitle,
+.logo small,
+.nav-links,
+.nav-status,
+.mobile-nav,
+.character-field,
+.character-en,
+.places-en,
+.place-name small,
+.place-tag,
+.city-profile-head,
+.play-en,
+.play-number,
+.play-title span,
+.play-tags,
+.play-ending-en,
+.profile-number {
+  font-family: "Inter", sans-serif;
+}
+
+
+/* ---------- CHINESE TITLES ---------- */
+
+h1,
+.about h2,
+.people h2,
+.places h2,
+.play h2,
+.character-info h3,
+.place-name strong,
+.place-group-head h3,
+.play-title h3,
+.play-ending h3,
+.logo span {
+  font-family: "Noto Serif TC", serif;
+}
+
+
+/* ---------- MAIN TITLES ---------- */
+
+.about h2,
+.people h2,
+.places h2,
+.play h2 {
+  font-weight: 500;
+}
+
+
+/* ---------- CHARACTER / PLACE NAMES ---------- */
+
+.character-info h3,
+.place-name strong,
+.place-group-head h3,
+.logo span {
+  font-weight: 500;
+}
+
+
+/* ---------- BODY COPY ---------- */
+
+.about-text,
+.place-item p,
+.play-intro,
+.play-content p,
+.play-note,
+.play-ending > p {
+  font-family: "Noto Serif TC", serif;
+  font-weight: 400;
+}
+/* =========================================
+   QICHUAN / GLOBAL TYPOGRAPHY
+========================================= */
+
+* {
+  font-family: "Noto Serif TC", serif !important;
+}
+/* =========================================
+   PLACES / HOVER PREVIEW — FINAL
+========================================= */
+
+@media screen and (min-width: 769px) {
+
+  .place-item-photo {
+    position: relative;
+  }
+
+  .place-preview {
+    position: fixed;
+
+    right: 3.5vw;
+    top: 50%;
+
+    width: 460px;
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+
+    transform: translateY(-50%) translateX(12px);
+
+    transition:
+      opacity 0.3s ease,
+      transform 0.4s ease,
+      visibility 0.3s ease;
+
+    z-index: 100;
+  }
+
+  .place-preview img {
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    object-fit: contain;
+
+    filter:
+      brightness(0.98)
+      contrast(1.02);
+
+    box-shadow:
+      0 24px 60px rgba(0, 0, 0, 0.16);
+  }
+
+  .place-preview span {
+    display: block;
+
+    margin-top: 10px;
+
+    color: #888;
+
+    font-size: 8px;
+    letter-spacing: 3px;
+    text-align: right;
+  }
+
+  .place-item-photo:hover .place-preview {
+    opacity: 1;
+    visibility: visible;
+
+    transform: translateY(-50%) translateX(0);
+  }
+
+}
+
+
+/* 手機不顯示 */
+@media screen and (max-width: 768px) {
+
+  .place-preview {
+    display: none;
+  }
+
+}
+
+}
+/* =========================================
+   PEOPLE / CHARACTER TAGS
+========================================= */
+
+.character-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+
+  margin-top: 16px;
+}
+
+.character-tags span {
+  display: inline-flex;
+  align-items: center;
+
+  padding: 6px 10px;
+
+  border: 1px solid rgba(255, 255, 255, 0.12);
+
+  color: #888;
+
+  font-size: 9px;
+  font-weight: 400;
+  letter-spacing: 1px;
+  line-height: 1;
+
+  transition:
+    color 0.25s ease,
+    border-color 0.25s ease,
+    background 0.25s ease;
+}
+
+.character-card:hover .character-tags span {
+  color: #bbb;
+  border-color: rgba(255, 255, 255, 0.22);
+}
+
+.character-tags span:hover {
+  color: #f1f1ee !important;
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.32) !important;
+}
+
+
+/* MOBILE */
+
+@media screen and (max-width: 768px) {
+
+  .character-tags {
+    gap: 6px;
+    margin-top: 14px;
+  }
+
+  .character-tags span {
+    padding: 5px 8px;
+    font-size: 8px;
+  }
+
+}
+/* =========================================
+   CHARACTER / ENTER STORY
+========================================= */
+
+.character-play {
+  margin-top: 28px;
+}
+
+.play-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 28px;
+
+  padding: 15px 18px;
+
+  border: 1px solid rgba(255, 255, 255, 0.18);
+
+  color: #f1f1ee;
+  text-decoration: none;
+
+  transition:
+    background 0.3s ease,
+    border-color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.play-link-main {
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+.play-link-sub {
+  color: #666;
+
+  font-size: 7px;
+  letter-spacing: 2px;
+
+  transition: color 0.3s ease;
+}
+
+.play-arrow {
+  display: inline-block;
+  margin-left: 5px;
+
+  transition: transform 0.3s ease;
+}
+
+.play-link:hover {
+  background: #f1f1ee;
+  border-color: #f1f1ee;
+
+  color: #111;
+}
+
+.play-link:hover .play-link-sub {
+  color: #777;
+}
+
+.play-link:hover .play-arrow {
+  transform: translate(3px, -3px);
+}
+
+
+/* MOBILE */
+
+@media screen and (max-width: 768px) {
+
+  .character-play {
+    margin-top: 22px;
+  }
+
+  .play-link {
+    gap: 18px;
+    padding: 13px 15px;
+  }
+
+  .play-link-main {
+    font-size: 9px;
+  }
+
+  .play-link-sub {
+    font-size: 6px;
+  }
+
+}
+/* =========================================
+   PEOPLE / CHARACTER ACTIONS
+========================================= */
+
+.character-actions {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+
+  margin-top: 24px;
+}
+
+.character-actions a {
+  margin: 0 !important;
+
+  font-size: 9px;
+  letter-spacing: 2px;
+  text-decoration: none;
+
+  transition:
+    color 0.25s ease,
+    opacity 0.25s ease;
+}
+
+.character-actions .profile-link {
+  color: #f1f1ee;
+}
+
+.character-actions .story-link {
+  color: #666;
+}
+
+.character-actions .story-link:hover {
+  color: #f1f1ee;
+}
+
+
+/* MOBILE */
+
+@media screen and (max-width: 768px) {
+
+  .character-actions {
+    gap: 16px;
+    margin-top: 20px;
+  }
+
+  .character-actions a {
+    font-size: 8px;
+    letter-spacing: 1.5px;
+  }
+
+}
+/* =========================================
+   PEOPLE / CLICKABLE CHARACTER CARD
+========================================= */
+
+.character-card {
+  position: relative;
+  cursor: pointer;
+}
+
+.card-profile-link {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+}
+
+/* ENTER STORY 必須高於整張卡的透明連結 */
+
+.character-actions {
+  position: relative;
+  z-index: 10;
+}
+
+/* 標籤不需要自己接收滑鼠事件 */
+
+.character-tags {
+  pointer-events: none;
+}
+/* ========================================
+   QICHUAN / PAGE LOAD
+======================================== */
+
+@keyframes qichuanTitleIn {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes qichuanContentIn {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* ABOUT */
+.about .section-label,
+.about h2 {
+  opacity: 0;
+  animation: qichuanTitleIn .8s cubic-bezier(.22, 1, .36, 1) forwards;
+}
+
+.about-layout {
+  opacity: 0;
+  animation: qichuanContentIn .9s .22s cubic-bezier(.22, 1, .36, 1) forwards;
+}
+
+
+/* PEOPLE */
+.people .section-label,
+.people h2 {
+  opacity: 0;
+  animation: qichuanTitleIn .8s cubic-bezier(.22, 1, .36, 1) forwards;
+}
+
+.character-grid {
+  opacity: 0;
+  animation: qichuanContentIn .9s .25s cubic-bezier(.22, 1, .36, 1) forwards;
+}
+
+
+/* PLACES */
+.places-header {
+  opacity: 0;
+  animation: qichuanTitleIn .8s cubic-bezier(.22, 1, .36, 1) forwards;
+}
+
+.place-group {
+  opacity: 0;
+  animation: qichuanContentIn .8s cubic-bezier(.22, 1, .36, 1) forwards;
+}
+
+.place-group:nth-of-type(1) {
+  animation-delay: .18s;
+}
+
+.place-group:nth-of-type(2) {
+  animation-delay: .28s;
+}
+
+.place-group:nth-of-type(3) {
+  animation-delay: .38s;
+}
+
+.place-group:nth-of-type(4) {
+  animation-delay: .48s;
+}
+
+
+/* PLAY */
+.play-header {
+  opacity: 0;
+  animation: qichuanTitleIn .8s cubic-bezier(.22, 1, .36, 1) forwards;
+}
+
+.play > *:not(.play-header) {
+  opacity: 0;
+  animation: qichuanContentIn .9s .25s cubic-bezier(.22, 1, .36, 1) forwards;
+}
+
+
+/* 無動畫偏好 */
+@media (prefers-reduced-motion: reduce) {
+
+  .about .section-label,
+  .about h2,
+  .about-layout,
+  .people .section-label,
+  .people h2,
+  .character-grid,
+  .places-header,
+  .place-group,
+  .play-header,
+  .play > *:not(.play-header) {
+    opacity: 1;
+    animation: none !important;
+    transform: none;
+  }
+}
+/* ========================================
+   QICHUAN / INTERACTION MOTION
+======================================== */
+
+.character-card,
+.character-image img,
+.place-item,
+.life-card,
+.relationship-card,
+.archive-photo,
+.enter-button,
+.play-link,
+.nav-links a {
+  transition-timing-function: cubic-bezier(.22, 1, .36, 1);
+}
+/* ========================================
+   QICHUAN / SITE FOOTER
+======================================== */
+
+.site-footer {
+  padding: 70px 8% 38px;
+
+  background: #0b0b0b;
+  color: #f1f1ee;
+
+  border-top: 1px solid rgba(255,255,255,.08);
+}
+
+.footer-main {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+
+  padding-bottom: 55px;
+}
+
+
+/* BRAND */
+
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-brand strong {
+  font-size: 22px;
+  font-weight: 500;
+  letter-spacing: 6px;
+}
+
+.footer-brand span {
+  margin-top: 8px;
+
+  color: #777;
+
+  font-size: 8px;
+  letter-spacing: 4px;
+}
+
+.footer-brand small {
+  margin-top: 28px;
+
+  color: #444;
+
+  font-size: 7px;
+  letter-spacing: 3px;
+}
+
+
+/* SYSTEM */
+
+.footer-system {
+  text-align: right;
+}
+
+.footer-status {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+
+  gap: 9px;
+}
+
+.footer-status i {
+  width: 5px;
+  height: 5px;
+
+  display: block;
+
+  background: #9fb9a5;
+  border-radius: 50%;
+
+  box-shadow: 0 0 8px rgba(159,185,165,.65);
+}
+
+.footer-status span {
+  color: #555;
+
+  font-size: 7px;
+  letter-spacing: 2px;
+}
+
+.footer-status strong {
+  color: #999;
+
+  font-size: 7px;
+  font-weight: 400;
+  letter-spacing: 2px;
+}
+
+.footer-system p {
+  margin: 12px 0 0;
+
+  color: #3f3f3f;
+
+  font-size: 7px;
+  letter-spacing: 2px;
+}
+
+
+/* BOTTOM */
+
+.footer-bottom {
+  padding-top: 25px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  border-top: 1px solid #222;
+}
+
+.footer-bottom p {
+  margin: 0;
+
+  color: #555;
+
+  font-size: 7px;
+  letter-spacing: 3px;
+}
+
+.footer-bottom span {
+  color: #444;
+
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+
+/* MOBILE */
+
+@media screen and (max-width: 768px) {
+
+  .site-footer {
+    padding: 55px 24px 45px;
+  }
+
+  .footer-main {
+    align-items: flex-start;
+    flex-direction: column;
+
+    gap: 45px;
+
+    padding-bottom: 40px;
+  }
+
+  .footer-system {
+    width: 100%;
+    text-align: left;
+  }
+
+  .footer-status {
+    justify-content: flex-start;
+  }
+
+  .footer-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+
+    gap: 12px;
+  }
+
+}
